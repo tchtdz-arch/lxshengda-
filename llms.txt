@@ -44,3 +44,5 @@ Location: Langxi Economic Development Zone, Xuancheng, Anhui, China (sales offic
   - [锻件超声波探伤验收标准怎么定](https://www.lxshengda.com/insights/ut-acceptance-criteria.html): GB/T 6402、ASTM A388、EN 10228-3、JIS G 0587 对比
   - [25Cr2Ni4MoV 是什么材料](https://www.lxshengda.com/insights/25cr2ni4mov-steel-guide.html): 成分窗口、大截面淬透性与转子锻件采购验收要点
   - [锻件常见缺陷：裂纹、白点、夹杂、折叠](https://www.lxshengda.com/insights/forging-defects-guide.html): 六类缺陷的成因、检出手段与验收条款写法
+  - [锻件加工余量和公差怎么定](https://www.lxshengda.com/insights/forging-machining-allowance.html): 余量构成、GB/T 21469/21470/12362 等级与订货条款写法
+  - [42CrMo 和 25Cr2Ni4MoV 怎么选](https://www.lxshengda.com/insights/42crmo-vs-25cr2ni4mov.html): 成分、大截面心部性能、低温韧性与价格五维对比

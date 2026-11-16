@@ -41,6 +41,12 @@ KEYWORDS = {
     "forging-defects-guide":
         "锻件缺陷,锻件裂纹,白点,氢白点,非金属夹杂,折叠,过热过烧,脱碳,"
         "锻件探伤,锻件质量,锻件验收,锻件检验",
+    "forging-machining-allowance":
+        "锻件加工余量,锻造公差,自由锻余量,GB/T 21469,GB/T 21470,GB/T 12362,"
+        "模锻公差,粗车交货,毛坯图,锻件余量,机加工余量",
+    "42crmo-vs-25cr2ni4mov":
+        "42CrMo,25Cr2Ni4MoV,42CrMo和25Cr2Ni4MoV区别,调质钢选材,合金结构钢,"
+        "轴用钢,转子钢,40CrNiMoA,淬透性,大截面锻件,锻件选材",
 }
 
 
