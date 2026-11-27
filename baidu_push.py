@@ -98,7 +98,8 @@ def main():
     log(f"[i] 站点 {SITE} · 待推 {len(targets)} 条（pending {len(read_pending())} 条优先）")
 
     ok, over, other = [], [], []
-    for u in targets:
+    prev_pending = read_pending()
+    for i, u in enumerate(targets):
         code, body = push_one(token, u)
         short = u.replace("https://www.lxshengda.com", "") or "/"
         try:
@@ -107,8 +108,12 @@ def main():
                 log(f"  [OK] {short:28s} success={data['success']} remain={data.get('remain','?')}")
                 ok.append(u)
             elif data.get("message") == "over quota":
-                log(f"  [!!] {short:28s} over quota -> pending")
+                log(f"  [!!] {short:28s} over quota -> pending（配额已满，中止本轮）")
                 over.append(u)
+                # 配额打满后不必再逐条试探：只把「原本就在 pending 里且尚未推」的 URL 留下，
+                # 避免把 sitemap 里的整站 URL 重复堆进 pending（会白耗次日额度）
+                over += [x for x in targets[i + 1:] if x in prev_pending]
+                break
             else:
                 log(f"  [xx] {short:28s} {code} {body[:100]}")
                 other.append(u)

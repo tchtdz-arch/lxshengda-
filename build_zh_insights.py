@@ -19,7 +19,9 @@ from zh_articles import ARTICLES
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "insights")
 SITE = "https://www.lxshengda.com"
-TODAY = "2026-11-05"
+TODAY = __import__("datetime").date.today().isoformat()
+# 既有文章的真实发布日；新增文章可在数据里加 "date" 字段覆盖
+DEFAULT_DATE = "2026-11-05"
 SITE_NAME = "郎溪胜达锻造有限公司"
 
 KEYWORDS = {
@@ -38,6 +40,9 @@ KEYWORDS = {
     "25cr2ni4mov-steel-guide":
         "25Cr2Ni4MoV,25Cr2Ni4MoV是什么材料,25Cr2Ni4MoV化学成分,25Cr2Ni4MoV力学性能,"
         "飞轮转子材料,汽轮机转子钢,合金结构钢,高强韧性锻件,转子锻件,锻件用钢",
+    "5crnimo-hammer-die-steel":
+        "5CrNiMo,5CrNiMo是什么材料,5CrNiMo热处理,5CrNiMo硬度,锤锻模,锤锻模具钢,"
+        "热锻模具钢,5CrMnMo,5CrNiMoV,模具钢模块,模块锻件,模具钢锻造",
     "forging-defects-guide":
         "锻件缺陷,锻件裂纹,白点,氢白点,非金属夹杂,折叠,过热过烧,脱碳,"
         "锻件探伤,锻件质量,锻件验收,锻件检验",
@@ -98,8 +103,8 @@ def article_json(a):
         "@type": "TechArticle",
         "headline": a["h1"],
         "description": a["desc"],
-        "datePublished": TODAY,
-        "dateModified": TODAY,
+        "datePublished": a.get("date", DEFAULT_DATE),
+        "dateModified": a.get('date', DEFAULT_DATE),
         "inLanguage": "zh-CN",
         "author": {"@type": "Organization", "name": SITE_NAME},
         "publisher": {"@type": "Organization", "name": SITE_NAME,
@@ -172,7 +177,7 @@ def build_article(a, header, footer, lightbox, scripts):
 {h}
 <section class="art-band">
 <div class="container art-body">
-<div class="art-meta"><a href="../insights.html">技术文章</a> · 技术说明 · {TODAY}</div>
+<div class="art-meta"><a href="../insights.html">技术文章</a> · 技术说明 · {a.get('date', DEFAULT_DATE)}</div>
 <h1>{a['h1']}</h1>
 <p class="art-lead">{a['lead']}</p>
 {a['body']}
@@ -206,14 +211,15 @@ def hub_json():
         "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": a["title"],
              "url": f"{SITE}/insights/{a['slug']}.html"}
-            for i, a in enumerate(ARTICLES)
+            for i, a in enumerate(list(reversed(ARTICLES)))
         ],
     }, ensure_ascii=False, indent=2)
 
 
 def build_hub(header, footer, lightbox, scripts):
     cards = ""
-    for a in ARTICLES:
+    # 新文章排在前面：ARTICLES 按发布先后追加，展示时倒序（最新优先）
+    for a in list(reversed(ARTICLES)):
         cards += f"""<a class="ins-card" href="insights/{a['slug']}.html">
 <h3>{a['title']}</h3>
 <p>{a['desc']}</p>
