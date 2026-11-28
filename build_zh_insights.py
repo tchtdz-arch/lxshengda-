@@ -43,6 +43,9 @@ KEYWORDS = {
     "5crnimo-hammer-die-steel":
         "5CrNiMo,5CrNiMo是什么材料,5CrNiMo热处理,5CrNiMo硬度,锤锻模,锤锻模具钢,"
         "热锻模具钢,5CrMnMo,5CrNiMoV,模具钢模块,模块锻件,模具钢锻造",
+    "hot-forging-die-steel-selection":
+        "5CrNi2MoV,5CrNi2MoV是什么材料,1.2714,热锻模具钢选材,锤锻模钢种,模具钢对照,"
+        "H13模具钢,模块锻件,心部硬度,模具模块锻造,热作模具钢",
     "forging-defects-guide":
         "锻件缺陷,锻件裂纹,白点,氢白点,非金属夹杂,折叠,过热过烧,脱碳,"
         "锻件探伤,锻件质量,锻件验收,锻件检验",
@@ -286,6 +289,7 @@ EN_SLUG = {
     "flywheel-rotor-forged-vs-cast": "forged-vs-cast-flywheel-rotor",
     "forging-ratio-and-internal-quality": "forging-ratio-and-internal-quality",
     "ut-acceptance-criteria": "ut-acceptance-criteria-forgings",
+    "hot-forging-die-steel-selection": "5crnimo-vs-5crni2mov-vs-h13",
 }
 EN_TITLE = {
     "h13-1-2344-skd61-difference": "H13 vs 1.2344 vs SKD61: One Steel, Three Names",
