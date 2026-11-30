@@ -395,13 +395,42 @@ def build_article(a, header, footer, lightbox, scripts):
 
 def build_hub(header, footer, lightbox, scripts):
     cards = ""
-    for a in ARTICLES:
+    list_items = ""
+    for i, a in enumerate(ARTICLES, 1):
         cards += f"""<a class="ins-card" href="insights/{a['slug']}.html">
 <h3>{a['title']}</h3>
 <p>{a['desc']}</p>
 <span>Read the note →</span>
 </a>
 """
+        list_items += ('    {"@type": "ListItem", "position": %d, "name": %s, '
+                       '"url": "%s/insights/%s.html"},\n'
+                       % (i, json.dumps(a["title"], ensure_ascii=False),
+                          SITE, a["slug"]))
+    list_items = list_items.rstrip(",\n")
+    hub_jsonld = """<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Forging Technical Insights",
+  "description": "Technical notes for forging buyers on grade equivalence, inspection standards and forging quality.",
+  "inLanguage": "en",
+  "itemListElement": [
+%s
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "%s/en/"},
+    {"@type": "ListItem", "position": 2, "name": "Insights", "item": "%s/en/insights.html"}
+  ]
+}
+</script>
+""" % (list_items, SITE, SITE)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -420,7 +449,7 @@ def build_hub(header, footer, lightbox, scripts):
 <link rel="alternate" hreflang="en" href="{SITE}/en/insights.html">
 <link rel="alternate" hreflang="x-default" href="{SITE}/en/insights.html">
 <link rel="stylesheet" href="../assets/style.css">
-</head>
+{hub_jsonld}</head>
 <body>
 {header}
 <section class="art-band">

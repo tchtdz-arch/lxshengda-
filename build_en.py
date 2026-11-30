@@ -76,12 +76,13 @@ def is_page_link(v):
 
 
 def needs_up(v):
-    """根级静态资源需要加 ../"""
+    """根级静态资源需要加 ../（忽略 ?v= 等查询串）"""
     if not v or v.startswith(("#", "http", "mailto:", "tel:", "//", "data:")):
         return False
-    if v.startswith("assets/"):
+    bare = v.split("?", 1)[0].split("#", 1)[0]
+    if bare.startswith("assets/"):
         return True
-    return v.lower().endswith(ASSET_EXT)
+    return bare.lower().endswith(ASSET_EXT)
 
 
 # JSON-LD 专用中英对照（页面 data-zh/data-en 覆盖不到的名称、地名等）
@@ -402,8 +403,8 @@ def build(page):
 
     html = str(soup)
 
-    # ---------- 12. onclick 里的图片路径 ----------
-    html = re.sub(r"openLightbox\('(?!\.\./|http)([^']+\.(?:webp|jpg|jpeg|png|gif))'",
+    # ---------- 12. onclick 里的图片路径（允许 ?v= 查询串）----------
+    html = re.sub(r"openLightbox\('(?!\.\./|http)([^']+\.(?:webp|jpg|jpeg|png|gif)[^']*)'",
                   r"openLightbox('../\1'", html)
 
     return html, dict(text=n_text, ph=n_ph, up=n_up, ld=n_ld, ldfix=n_ld_fixed[0])
