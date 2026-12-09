@@ -438,7 +438,7 @@ def build_hub(header, footer, lightbox, scripts):
 <link rel="icon" type="image/png" href="../favicon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Technical Insights | Forging Standards &amp; Grades</title>
-<meta name="description" content="Technical notes for forging buyers: grade equivalence (H13 / 1.2344 / SKD61), UT acceptance criteria, forged versus cast rotors, and reading a Chinese mill certificate.">
+<meta name="description" content="Technical notes for forging buyers: H13 grade equivalence, UT acceptance, forged versus cast rotors, die steel selection, and mill certificate reading.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{SITE}/en/insights.html">
 <meta property="og:type" content="website">
