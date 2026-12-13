@@ -30,3 +30,6 @@ __pycache__/
 
 # 构建前备份（中文文章上线临时目录）
 .bak_zhinsights/
+
+# 工作区本地记忆（不进公开仓库）
+.workbuddy/
