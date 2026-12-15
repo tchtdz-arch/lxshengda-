@@ -273,4 +273,85 @@ ARTICLES_EXTRA = [
     "They answer different questions. Ultrasonic testing finds volumetric defects; HIC testing evaluates the steel's resistance to hydrogen-induced cracking in the specified environment. Whether HIC testing is required depends on the application and should be stated in the purchase order."),
  ],
 },
+{
+ "slug": "forging-quote-cost-factors",
+ "title": "Forging Quote: 6 Factors That Drive the Price",
+ "seo_title": "Forging Quote: 6 Cost Factors &amp; RFQ Checklist",
+ "desc": "Why forging quotes for one drawing differ, the six factors that set the price, per-kg vs per-piece pricing, and the RFQ checklist that makes quotes comparable.",
+ "h1": "Forging Quote: Six Factors That Actually Drive the Price",
+ "lead": "Send the same drawing to three forging suppliers and the quotes rarely land within ten percent of each other. In most cases nobody is padding the number: each supplier has quietly filled in the blanks differently — assumed a delivery condition, a sampling position, an inspection class, or a weight basis. This note sets out the six factors behind a forging quote and the information that makes quotes genuinely comparable.",
+ "date": "2026-12-15",
+ "body": """
+<h2>Why quotes for one drawing rarely match</h2>
+<p>A drawing defines geometry. It does not define the grade standard and melting route, the delivery condition, where test samples are taken, which UT acceptance class applies, whether machining is included, or what the quoted weight actually refers to. When those items are missing, a supplier has to assume something — and the safest assumption is usually the conservative, more expensive one. Align the assumptions first and the spread normally narrows considerably.</p>
+
+<h2>The six factors that set the price</h2>
+<table class="art-table">
+<thead><tr><th>Factor</th><th>What it changes</th><th>What to state on the RFQ</th></tr></thead>
+<tbody>
+<tr><td>Grade &amp; melting route</td><td>Raw material cost, ingot size, whether vacuum degassing or ESR is required</td><td>Grade plus the governing standard and edition, and any cleanliness requirement</td></tr>
+<tr><td>Section &amp; forging ratio</td><td>Ingot size, number of heats, press time, ability to consolidate the core</td><td>Finished section, rough/finished geometry, and any reduction requirement</td></tr>
+<tr><td>Heat treatment &amp; condition</td><td>Furnace time, energy, which processes are in scope</td><td>Delivery condition plus hardness or mechanical property targets</td></tr>
+<tr><td>Inspection &amp; acceptance class</td><td>Chemical, tensile/impact, hardness, metallography, UT, third-party survey</td><td>Test item list with the standard and acceptance level for each</td></tr>
+<tr><td>Quantity &amp; machining scope</td><td>Tooling amortisation, campaign versus one-off, whether rough or finish machining is included</td><td>Batch quantity, annual cadence, and the exact scope boundary</td></tr>
+<tr><td>Documents, packing &amp; delivery</td><td>Certificate package, language, rust protection, marking and traceability</td><td>Report list, language, third-party inspection, packing and delivery terms</td></tr>
+</tbody>
+</table>
+<p>The first factor is often described as the grade setting the floor: a high-alloy steel or a grade requiring vacuum degassing simply costs more at the material and melting stage, and there is limited room to negotiate that. For the logic behind grade selection, see our notes on <a href="h13-vs-1-2344-vs-skd61.html">H13 / 1.2344 / SKD61 equivalence</a> and on <a href="5crnimo-vs-5crni2mov-vs-h13.html">choosing a hot-work die material</a>; for a different application, the <a href="hydraulic-cylinder-barrel-forging-materials.html">cylinder barrel material comparison</a> shows the same trade-off.</p>
+<p>The second and fourth factors are the most commonly underestimated. A larger section does not just mean more metal — it means a bigger ingot, more heats and longer furnace cycles, and if the core has to be consolidated and sampled the route lengthens again. Our note on <a href="forging-ratio-and-internal-quality.html">forging ratio and internal quality</a> explains the link between reduction, segregation and UT results. Inspection levels work the same way: from a simple release UT scan to full standard-based grading with plotted indications is a real difference in work. The <a href="ut-acceptance-criteria-forgings.html">UT acceptance criteria guide</a> gives wording that can go straight into a purchase order, and <a href="reading-chinese-mill-certificate.html">how to read a Chinese mill certificate</a> covers the document side. Where the environment imposes extra chemistry and hardness controls — for example <a href="sour-service-forgings-nace-mr0175.html">NACE MR0175 sour service</a> — those belong in the RFQ too, not in a later email.</p>
+
+<h2>Pricing basis: per kg, per piece, per set</h2>
+<table class="art-table">
+<thead><tr><th>Basis</th><th>Typical use</th><th>What to check when comparing</th></tr></thead>
+<tbody>
+<tr><td>Per kg / per tonne</td><td>Shafts, discs, rings with a defined grade and regular shape</td><td>Agree whether the weight is net, as-forged, or the charged ingot weight</td></tr>
+<tr><td>Per piece</td><td>Complex shapes or parts where machining dominates</td><td>Confirm which stage the unit price covers: as-forged, rough turned or finished</td></tr>
+<tr><td>Per set</td><td>Matched components, die assemblies, paired parts</td><td>List what the set contains and whether assembly and matched inspection are included</td></tr>
+</tbody>
+</table>
+<p>With weight-based pricing the usual source of dispute is which weight is meant. The industry chain runs roughly: part net weight, plus machining allowance to reach the as-forged weight, then allowance for scale loss and cropping to reach the charged (input) weight. Material is purchased on input weight, so weight-based quotes usually land at that end of the chain. If one supplier quotes on net weight and another on input weight, the unit prices are not comparable at all — ask the question before comparing.</p>
+
+<h2>The RFQ checklist</h2>
+<p>Sending the following items in one pass raises quote accuracy and removes several rounds of clarification.</p>
+<table class="art-table">
+<thead><tr><th>Item</th><th>Why it is needed</th><th>If it is missing</th></tr></thead>
+<tbody>
+<tr><td>Part drawing with dimensions and tolerances</td><td>Defines shape, section and machining volume</td><td>Allowances are estimated and quotes tend to be padded</td></tr>
+<tr><td>Grade and governing standard</td><td>Sets material cost and melting route</td><td>A default grade or cleanliness level is assumed</td></tr>
+<tr><td>Quantity and delivery cadence</td><td>Tooling amortisation, furnace batching, one-off versus series</td><td>Prototype and series prices get compared as if equivalent</td></tr>
+<tr><td>Delivery condition</td><td>Draws the scope boundary and heat treatment ownership</td><td>Outsourced processes discovered after arrival</td></tr>
+<tr><td>Machining allowance and surface requirements</td><td>Affects as-forged and input weight</td><td>Weight-based quotes have different bases</td></tr>
+<tr><td>Heat treatment, hardness and mechanical properties</td><td>Sets furnace time, testing and sampling positions</td><td>Properties added later force a re-quote</td></tr>
+<tr><td>Inspection items and acceptance levels</td><td>Defines the report list and NDT workload</td><td>Extra testing, cost and lead time at acceptance</td></tr>
+<tr><td>Packing, delivery and certification requirements</td><td>Rust protection, accompanying documents, system or origin certificates</td><td>Incomplete documentation blocks goods-in and traceability</td></tr>
+</tbody>
+</table>
+
+<h2>What a quotation should state</h2>
+<ul>
+<li><strong>Pricing basis</strong>: unit in currency per kg or per tonne, which weight definition applies, and whether the per-piece weight is consistent with the total.</li>
+<li><strong>Delivery condition and hardness</strong>: the condition named unambiguously, with hardness or properties given as a range and a test location — not just the words quenched and tempered.</li>
+<li><strong>Inspection reports included</strong>: chemical, mechanical, hardness, UT, macro/metallography listed item by item, with third-party involvement stated.</li>
+<li><strong>Allowances and tolerances</strong>: if rough or finish machining is in scope, the allowance values and acceptance tolerances written down.</li>
+<li><strong>Validity and material adjustment clause</strong>: how the unit price responds to steel price movement, and how long the quote stands.</li>
+</ul>
+
+<h2>Three recurring mistakes</h2>
+<p><strong>Comparing unit prices without comparing condition.</strong> An as-forged part is naturally cheaper per kg than a quenched, tempered and rough-turned one — the latter simply saves your own heat treatment and machining. Compare total cost, including capacity occupied.</p>
+<p><strong>Leaving the inspection level vague.</strong> Provide a certificate does not cover UT grading, core sampling or the number of impact specimens. A loose clause often means re-testing, extra cost and lost lead time at acceptance.</p>
+<p><strong>Benchmarking a net-weight quote against an input-weight quote.</strong> The bases differ. One question — is this input weight or net weight — removes most invalid comparisons.</p>
+
+<h2>Pulling it together</h2>
+<p>A forging quote is the sum of every technical decision before it: <a href="h13-vs-1-2344-vs-skd61.html">grade equivalence</a> and <a href="5crnimo-vs-5crni2mov-vs-h13.html">die material selection</a> set the material floor, <a href="forging-ratio-and-internal-quality.html">reduction and section</a> set the process length, <a href="forged-vs-cast-flywheel-rotor.html">forged versus cast construction</a> sets the quality premise, and <a href="ut-acceptance-criteria-forgings.html">acceptance class</a> plus <a href="reading-chinese-mill-certificate.html">certificate requirements</a> set the inspection cost. Where the service environment is demanding, <a href="sour-service-forgings-nace-mr0175.html">MR0175</a> and <a href="hydraulic-cylinder-barrel-forging-materials.html">barrel material selection</a> add their own conditions on top.</p>
+<p>We forge shafts, rings, discs, die blocks and rotor-type forgings to drawing, with several delivery conditions from as-forged through finish machining, and chemical, mechanical and UT reports with heat-number traceability. Send the checklist above with your enquiry and we will align condition, allowances and test items before quoting, so there is no low price in, extra charges at acceptance.</p>
+""",
+ "faq": [
+   ("Why do three quotes for the same drawing differ so much?",
+    "Usually because of different assumptions, not arbitrary pricing. Delivery condition, inspection level, machining allowance and the weight basis (net, as-forged or input weight) are the common gaps; each supplier fills them conservatively. Stating these items in the RFQ normally narrows the spread considerably."),
+   ("For a per-kg quote, is the weight net or input weight?",
+    "The industry chain runs from part net weight, plus machining allowance to the as-forged weight, then allowance for scale loss and cropping to the input (charged) weight. Material is bought on input weight, so weight-based quotes usually sit at that end. Always confirm which definition a supplier used before comparing unit prices."),
+   ("Is a drawing enough to request a forging quotation?",
+    "No. A drawing fixes geometry, but not the grade and governing standard, delivery condition, hardness or mechanical property targets, inspection and acceptance levels, batch cadence or packing and documentation requirements. Without these, a supplier must assume the most common or most conservative case. The eight-item checklist in this note is what we recommend sending in one pass."),
+ ],
+},
 ]

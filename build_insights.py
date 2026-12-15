@@ -20,6 +20,16 @@ OUT = os.path.join(EN, "insights")
 SITE = "https://www.lxshengda.com"
 TODAY = "2026-10-18"
 
+# 英文 slug → 中文 slug（用于 zh-CN hreflang 互指；无对应文章时降级到中文列表页）
+ZH_SLUG = {
+    "h13-vs-1-2344-vs-skd61": "h13-1-2344-skd61-difference",
+    "forged-vs-cast-flywheel-rotor": "flywheel-rotor-forged-vs-cast",
+    "forging-ratio-and-internal-quality": "forging-ratio-and-internal-quality",
+    "ut-acceptance-criteria-forgings": "ut-acceptance-criteria",
+    "5crnimo-vs-5crni2mov-vs-h13": "hot-forging-die-steel-selection",
+    "forging-quote-cost-factors": "forging-quotation-cost-factors",
+}
+
 ARTICLES = [
 {
  "slug": "h13-vs-1-2344-vs-skd61",
@@ -312,8 +322,8 @@ def article_json(a):
         "@type": "TechArticle",
         "headline": a["h1"],
         "description": a["desc"],
-        "datePublished": TODAY,
-        "dateModified": TODAY,
+        "datePublished": a.get("date", TODAY),
+        "dateModified": a.get("date", TODAY),
         "inLanguage": "en",
         "author": {"@type": "Organization", "name": "Langxi Shengda Forging Co., Ltd."},
         "publisher": {"@type": "Organization", "name": "Langxi Shengda Forging Co., Ltd.",
@@ -338,6 +348,8 @@ def build_article(a, header, footer, lightbox, scripts):
     faq_html = "".join(
         f'<div class="faq-item"><div class="q">{q}</div><div class="a-body"><p>{ans}</p></div></div>'
         for q, ans in a["faq"])
+    zh_slug = ZH_SLUG.get(a["slug"])
+    zh_url = f"{SITE}/insights/{zh_slug}.html" if zh_slug else f"{SITE}/insights.html"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -354,6 +366,7 @@ def build_article(a, header, footer, lightbox, scripts):
 <meta property="og:url" content="{SITE}/en/insights/{a['slug']}.html">
 <meta property="og:locale" content="en_US">
 <link rel="alternate" hreflang="en" href="{SITE}/en/insights/{a['slug']}.html">
+<link rel="alternate" hreflang="zh-CN" href="{zh_url}">
 <link rel="alternate" hreflang="x-default" href="{SITE}/en/insights/{a['slug']}.html">
 <link rel="stylesheet" href="../../assets/style.css">
 <script type="application/ld+json">
@@ -370,7 +383,7 @@ def build_article(a, header, footer, lightbox, scripts):
 {header}
 <section class="art-band">
 <div class="container art-body">
-<div class="art-meta"><a href="../insights.html">Insights</a> · Technical note · {TODAY}</div>
+<div class="art-meta"><a href="../insights.html">Insights</a> · Technical note · {a.get('date', TODAY)}</div>
 <h1>{a['h1']}</h1>
 <p class="art-lead">{a['lead']}</p>
 {a['body']}
@@ -508,13 +521,14 @@ def update_sitemap():
     p = os.path.join(HERE, "sitemap_en.xml")
     s = io.open(p, encoding="utf-8").read()
     s = re.sub(r"\s*<url>\s*<loc>[^<]*/en/insights[^<]*</loc>.*?</url>", "", s, flags=re.S)
-    entries = [f"{SITE}/en/insights.html"] + [f"{SITE}/en/insights/{a['slug']}.html" for a in ARTICLES]
+    dated = [(f"{SITE}/en/insights.html", TODAY)]
+    dated += [(f"{SITE}/en/insights/{a['slug']}.html", a.get('date', TODAY)) for a in ARTICLES]
     add = ""
-    for loc in entries:
-        add += f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{TODAY}</lastmod>\n  </url>\n"
+    for loc, d in dated:
+        add += f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n"
     s = s.replace("</urlset>", add + "</urlset>")
     io.open(p, "w", encoding="utf-8", newline="").write(s)
-    print(f"  sitemap_en.xml 更新: +{len(entries)} 条")
+    print(f"  sitemap_en.xml 更新: +{len(dated)} 条")
 
 
 def main():

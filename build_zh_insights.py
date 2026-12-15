@@ -29,8 +29,12 @@ KEYWORDS = {
         "H13,1.2344,SKD61,4Cr5MoSiV1,热作模具钢,模具钢牌号对照,H13成分,1.2344成分,"
         "H13和1.2344区别,模具钢选材,宝钢H13",
     "flywheel-rotor-forged-vs-cast":
-        "飞轮储能转子,飞轮转子锻件,转子锻件,锻件和铸件区别,飞轮储能,"
-        "转子锻造,高速转子,25Cr2Ni4MoV,飞轮转子材料",
+        "锻件和铸件区别,锻造与铸造转子,铸件转子,锻件转子,飞轮转子锻造还是铸造,"
+        "铸造缺陷,锻件流线,高速转子",
+    "flywheel-rotor-forging-specification":
+        "飞轮储能转子,飞轮转子锻件,转子锻件,飞轮转子材料,飞轮储能,飞轮储能转子锻件,"
+        "转子锻件技术要求,转子锻件验收,高周疲劳,储能飞轮,转子用钢,转子锻件探伤,"
+        "飞轮转子技术协议,25Cr2Ni4MoV转子",
     "forging-ratio-and-internal-quality":
         "锻造比,锻造比计算,锻件内部质量,锻造工艺,锻件疏松,锻造流线,"
         "锻件探伤,锻件晶粒度,锻造变形量",
@@ -302,12 +306,14 @@ EN_SLUG = {
     "forging-ratio-and-internal-quality": "forging-ratio-and-internal-quality",
     "ut-acceptance-criteria": "ut-acceptance-criteria-forgings",
     "hot-forging-die-steel-selection": "5crnimo-vs-5crni2mov-vs-h13",
+    "forging-quotation-cost-factors": "forging-quote-cost-factors",
 }
 EN_TITLE = {
     "h13-1-2344-skd61-difference": "H13 vs 1.2344 vs SKD61: One Steel, Three Names",
     "flywheel-rotor-forged-vs-cast": "Forged vs Cast Flywheel Rotor",
     "forging-ratio-and-internal-quality": "Forging Ratio and Internal Quality",
     "ut-acceptance-criteria": "UT Acceptance Criteria for Forgings",
+    "forging-quotation-cost-factors": "Forging Quote: 6 Factors That Drive the Price",
 }
 
 
