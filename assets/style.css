@@ -402,3 +402,16 @@ html[lang="en"] .f-line{font-size:13px}
 .further-reading li{font-size:13.5px;line-height:1.8;color:#5A6478}
 .further-reading a{color:#1B4F9C;text-decoration:none}
 @media(max-width:760px){.art-band{padding:92px 18px 44px}.fr-band{padding:0 18px 44px}.art-body h1{font-size:25px}.art-lead{font-size:15px}.ins-grid{grid-template-columns:1fr}.art-table{display:block;overflow-x:auto;font-size:12.5px}.art-table th,.art-table td{min-width:88px;overflow-wrap:normal;word-break:normal}}
+
+/* 中英同名页正文互链 + sitemap 收录结论 */
+.lang-xlink{padding:0 24px 34px;background:#fff}
+.lang-xlink .container{max-width:1180px;margin:0 auto}
+.xlink-note{padding:13px 18px;background:#f7f8fb;border:1px solid #e8eaf0;border-radius:10px;font-size:13px;color:#5A6478}
+.xlink-note a{color:#1B4F9C;text-decoration:none;font-weight:600}
+.xlink-note a:hover{text-decoration:underline}
+.seo-status{padding:0 24px 30px;background:#fff}
+.seo-status .container{max-width:1180px;margin:0 auto}
+.seo-card{padding:18px 20px;background:#fbfcff;border:1px solid #e4eaf5;border-radius:12px}
+.seo-card h2{font-size:16px;margin:0 0 10px;color:#1B2233}
+.seo-card p{font-size:13.5px;line-height:1.85;color:#5A6478;margin:0}
+@media(max-width:760px){.lang-xlink,.seo-status{padding-left:18px;padding-right:18px}.xlink-note,.seo-card{padding:12px 14px;font-size:12.5px}}

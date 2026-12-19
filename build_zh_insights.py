@@ -290,6 +290,9 @@ def build_hub(header, footer, lightbox, scripts):
 {cards}</div>
 </div>
 </section>
+<section class="lang-xlink"><div class="container">
+<div class="xlink-note"><span data-en="Also available in Chinese" data-zh="本页另有英文版本">本页另有英文版本</span> · <a href="en/insights.html">English version →</a></div>
+</div></section>
 {footer}
 {lightbox}
 <script>window.LX_FORCE_LANG='zh';</script>
