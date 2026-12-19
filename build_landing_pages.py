@@ -29,6 +29,14 @@ LANDING_PAGES = {
     ],
 }
 
+# 落地页 → 询价来源代码。contact.html 收到 ?src=... 后会预选对应产品，
+# 并把来源采购页写进询价邮件，方便在拿到统计 ID 之前也能做人工归因。
+SOURCE_BY_SLUG = {
+    "h13-die-steel-supplier.html": "h13",
+    "flywheel-rotor-forging-manufacturer.html": "flywheel",
+    "25cr2ni4mov-forgings.html": "25cr",
+}
+
 SOCIAL_HTML = (
     '<div class="f-line f-social">'
     '<a href="https://www.facebook.com/profile.php?id=61596347517612" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">'
@@ -1596,7 +1604,14 @@ def write_pages():
     for fn in builders:
         d = fn()
         out = HERE / ("en" if d["lang"] == "en" else "") / d["slug"]
-        write_text(out, render_document(**d))
+        page = render_document(**d)
+        src = SOURCE_BY_SLUG.get(d["slug"], "")
+        if src:
+            page = page.replace(
+                'href="contact.html#inquiryForm"',
+                f'href="contact.html?src={src}#inquiryForm"',
+            )
+        write_text(out, page)
         print("written", out.relative_to(HERE))
 
 

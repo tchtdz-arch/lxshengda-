@@ -4,6 +4,17 @@ var currentLang = (function(){
   if(typeof window!=='undefined' && window.LX_FORCE_LANG) return window.LX_FORCE_LANG;
   try{return localStorage.getItem('lang')||'zh';}catch(e){return 'zh';}
 })();
+// ===== 采购落地页询价归因：contact.html?src=h13|flywheel|25cr =====
+var LP_SOURCE_LABELS = {
+  h13: 'H13 模具钢采购页',
+  flywheel: '飞轮储能转子锻件采购页',
+  '25cr': '25Cr2Ni4MoV 锻件采购页'
+};
+var lpSourceCode = (function(){
+  var m = /[?&]src=(h13|flywheel|25cr)(?:&|$)/.exec(window.location.search);
+  return m ? m[1] : '';
+})();
+var lpSourceLabel = lpSourceCode ? LP_SOURCE_LABELS[lpSourceCode] : '';
 function applyLang(lang){
   currentLang = lang;
   try{localStorage.setItem('lang',lang);}catch(e){}
@@ -55,6 +66,10 @@ if(toggle && nav){
 // 询价表单 → 邮件（仅首页有该表单）
 var inquiryForm = document.getElementById('inquiryForm');
 if(inquiryForm){
+  if(lpSourceCode){
+    var lpProduct = inquiryForm.querySelector('option[data-src="'+lpSourceCode+'"]');
+    if(lpProduct){lpProduct.selected = true;}
+  }
   inquiryForm.addEventListener('submit',function(e){
     e.preventDefault();
     var name=document.getElementById('fName').value.trim();
@@ -65,6 +80,10 @@ if(inquiryForm){
     var msg=document.getElementById('fMsg').value.trim();
     var body='客户称呼：'+name+'\n公司名称：'+company+'\n联系电话：'+phone+'\n电子邮箱：'+email+'\n咨询产品：'+product+'\n需求描述：'+msg;
     var subject='网站询价 - '+name+' - '+product;
+    if(lpSourceLabel){
+      body+='\n询价来源：'+lpSourceLabel;
+      subject+=' ['+lpSourceLabel+']';
+    }
     // 询价统一发往 Gmail（页面已不再展示 163，且海外送达率更好）
     var mailTo = 'sales@lxshengda.com';
     window.location.href='mailto:'+mailTo+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
