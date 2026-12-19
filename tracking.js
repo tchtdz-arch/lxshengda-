@@ -8,7 +8,7 @@
    - inquiry_form_submit：提交 contact.html 上的询价表单
    GA4 可在后台把 inquiry_form_submit 标记为关键事件；百度统计看「事件分析」。 */
 (function (w, d) {
-  var BAIDU_HM_ID = '';   // 例：'ab12cd34ef56ab12cd34ef56ab12cd34'
+  var BAIDU_HM_ID = 'b92ab396d68aa1cf64507107475ca98f';   // 例：'ab12cd34ef56ab12cd34ef56ab12cd34'
   var GA4_ID = '';        // 例：'G-ABCD1234EF'
 
   if (BAIDU_HM_ID) {
