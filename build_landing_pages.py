@@ -1831,12 +1831,91 @@ def patch_existing_pages():
     insert_bridge("en/flywheel-rotor.html", fly_en_visible)
 
 
+# 文章 → 采购页的正文内链（放在文章末尾的 .art-cta 里，是编辑性入口，
+# 不是全站模板链接，权重比页脚/站点地图更集中）。重跑本脚本会幂等补回。
+ARTICLE_INBOUND_LINKS = {
+    "insights/h13-1-2344-skd61-difference.html": (
+        "../h13-die-steel-supplier.html",
+        "H13 模具钢供应商采购页 — 供货形态、检验范围与询价清单 →",
+        "采购入口：",
+    ),
+    "insights/hot-forging-die-steel-selection.html": (
+        "../h13-die-steel-supplier.html",
+        "H13 模具钢供应商采购页 — 宝钢渠道、检验项目与询价要点 →",
+        "采购入口：",
+    ),
+    "insights/flywheel-rotor-forged-vs-cast.html": (
+        "../flywheel-rotor-forging-manufacturer.html",
+        "飞轮储能转子锻件厂家采购页 — 10⁷ 周次疲劳验证、全流程 UT 与询价清单 →",
+        "采购入口：",
+    ),
+    "insights/flywheel-rotor-forging-specification.html": (
+        "../flywheel-rotor-forging-manufacturer.html",
+        "飞轮储能转子锻件厂家采购页 — 按图定制、供货范围与询价清单 →",
+        "采购入口：",
+    ),
+    "insights/25cr2ni4mov-steel-guide.html": (
+        "../25cr2ni4mov-forgings.html",
+        "25Cr2Ni4MoV 锻件厂家采购页 — 供货形态、成分窗口与采购验收要点 →",
+        "采购入口：",
+    ),
+    "insights/42crmo-vs-25cr2ni4mov.html": (
+        "../25cr2ni4mov-forgings.html",
+        "25Cr2Ni4MoV 锻件厂家采购页 — 按图定制与询价验收清单 →",
+        "采购入口：",
+    ),
+    "en/insights/h13-vs-1-2344-vs-skd61.html": (
+        "../h13-die-steel-supplier.html",
+        "H13 die steel supplier page — supply forms, inspection scope and RFQ checklist →",
+        "Procurement page:",
+    ),
+    "en/insights/5crnimo-vs-5crni2mov-vs-h13.html": (
+        "../h13-die-steel-supplier.html",
+        "H13 die steel supplier page — round bars, forged blocks, heat-treated parts and RFQ checklist →",
+        "Procurement page:",
+    ),
+    "en/insights/forged-vs-cast-flywheel-rotor.html": (
+        "../flywheel-rotor-forging-manufacturer.html",
+        "Flywheel rotor forging manufacturer — supply scope, 10⁷-cycle fatigue verification and RFQ checklist →",
+        "Procurement page:",
+    ),
+    "en/insights/forging-ratio-and-internal-quality.html": (
+        "../25cr2ni4mov-forgings.html",
+        "25Cr2Ni4MoV forgings — rotor steel supply, composition window and RFQ acceptance points →",
+        "Procurement page:",
+    ),
+}
+
+
+def patch_article_inbound_links():
+    for rel, (href, anchor, label) in ARTICLE_INBOUND_LINKS.items():
+        path = HERE / rel
+        text = path.read_text(encoding="utf-8")
+        if 'data-lp-inbound="1"' in text:
+            continue
+        m = re.search(r'<div class="art-cta">.*?</div>', text, re.S)
+        if not m:
+            print("art-cta not found:", rel)
+            continue
+        block = m.group(0)
+        bridge = (
+            f'<p data-lp-inbound="1" style="margin:-2px 0 0;font-size:13px">'
+            f'<span style="color:#E8590C;font-weight:700">{label}</span> '
+            f'<a href="{href}" style="color:#1B4F9C;font-weight:600">{anchor}</a></p>'
+        )
+        new_block = block[:-6] + bridge + "</div>"
+        text = text.replace(block, new_block, 1)
+        write_text(path, text)
+        print("article inbound link added:", rel)
+
+
 def main():
     write_pages()
     update_sitemap_xml()
     update_sitemap_pages()
     update_llms()
     patch_existing_pages()
+    patch_article_inbound_links()
     # 让全站已有的 style.css / main.js / landing.css / tracking.js 引用
     # 都带上当前内容哈希版本，避免 24h 浏览器缓存继续用旧脚本。
     import bump_assets
