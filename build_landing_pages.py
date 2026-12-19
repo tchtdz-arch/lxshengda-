@@ -1837,6 +1837,10 @@ def main():
     update_sitemap_pages()
     update_llms()
     patch_existing_pages()
+    # 让全站已有的 style.css / main.js / landing.css / tracking.js 引用
+    # 都带上当前内容哈希版本，避免 24h 浏览器缓存继续用旧脚本。
+    import bump_assets
+    bump_assets.bump(verbose=False)
 
 
 if __name__ == "__main__":

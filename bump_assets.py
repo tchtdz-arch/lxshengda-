@@ -16,7 +16,7 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-RESOURCES = ("style.css", "main.js")
+RESOURCES = ("style.css", "main.js", "landing.css")
 SKIP_DIRS = {".git", ".vercel", "node_modules", ".playwright-cli"}
 
 
@@ -44,6 +44,10 @@ def bump(verbose=True):
             vers[name] = _digest(p)
             if verbose:
                 print(f"  {name} -> v={vers[name]}")
+    tracking_p = os.path.join(ROOT, "tracking.js")
+    tracking_v = _digest(tracking_p) if os.path.exists(tracking_p) else ""
+    if tracking_v and verbose:
+        print(f"  tracking.js -> v={tracking_v}")
     if not vers:
         print("  [bump] assets 下没有可处理的资源，跳过")
         return 0, 0
@@ -66,6 +70,13 @@ def bump(verbose=True):
         out = src
         for name, v in vers.items():
             out = pats[name].sub(lambda m, _v=v: f"{m.group(1)}?v={_v}", out)
+        if tracking_v:
+            # /tracking.js is referenced from the site root, not from assets/.
+            out = re.sub(
+                r"(/tracking\.js)(\?v=[0-9a-fA-F]+)?",
+                lambda m, _v=tracking_v: f"{m.group(1)}?v={_v}",
+                out,
+            )
         if out != src:
             with open(fp, "wb") as f:
                 f.write(out.encode("utf-8"))
