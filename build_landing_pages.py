@@ -44,6 +44,12 @@ CHECKLIST_BY_SLUG = {
     "25cr2ni4mov-forgings.html": "25cr-rfq-checklist",
 }
 
+MAIL_TOPIC_BY_SLUG = {
+    "h13-die-steel-supplier.html": ("H13 die steel", "H13 模具钢"),
+    "flywheel-rotor-forging-manufacturer.html": ("Flywheel rotor forgings", "飞轮储能转子锻件"),
+    "25cr2ni4mov-forgings.html": ("25Cr2Ni4MoV forgings", "25Cr2Ni4MoV 锻件"),
+}
+
 SOCIAL_HTML = (
     '<div class="f-line f-social">'
     '<a href="https://www.facebook.com/profile.php?id=61596347517612" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">'
@@ -1636,6 +1642,35 @@ def write_pages():
                 'href="contact.html#inquiryForm"',
                 f'href="contact.html?src={src}#inquiryForm"',
             )
+        # 直点 mailto 的访客也得到一份结构化邮件草稿，并带上采购页地址。
+        topic_en, topic_zh = MAIL_TOPIC_BY_SLUG.get(d["slug"], ("forgings", "锻件"))
+        page_url = SITE + ("/en/" if d["lang"] == "en" else "/") + d["slug"]
+        if d["lang"] == "en":
+            mail_body = (
+                "Hello Shengda team,\n\nPlease quote the following:\n"
+                f"- Product / grade: {topic_en}\n"
+                "- Drawing or size (diameter / dimensions):\n"
+                "- Quantity:\n"
+                "- Required delivery date:\n"
+                "- Inspection / documentation requirements:\n\n"
+                f"Sent from: {page_url}"
+            )
+        else:
+            mail_body = (
+                "胜达团队，您好！\n\n请协助报价：\n"
+                f"- 产品 / 牌号：{topic_zh}\n"
+                "- 图纸或规格（直径 / 尺寸）：\n"
+                "- 数量：\n"
+                "- 期望到货时间：\n"
+                "- 检验 / 文件要求：\n\n"
+                f"来自采购页：{page_url}"
+            )
+        encoded_body = quote(mail_body, safe="")
+        page = re.sub(
+            r'href="(mailto:[^"\s]*\?subject=[^"]*)"',
+            lambda m: m.group(0) if "&body=" in m.group(0) else f'href="{m.group(1)}&body={encoded_body}"',
+            page,
+        )
         write_text(out, page)
         print("written", out.relative_to(HERE))
 
