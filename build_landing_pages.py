@@ -294,6 +294,8 @@ def hero_html(lang, slug, *, tag, h1, lead, chips, buttons, crumb, crumb_label, 
 
 def render_document(*, lang, slug, title, desc, keywords, og_image, main_html, faqs, product_ld, breadcrumb):
     canonical = (SITE + ("/" if lang == "zh" else "/en/") + slug)
+    # Product/schema identity: include the canonical page URL on all six versions.
+    product_ld = {**product_ld, "url": canonical}
     zh_url = SITE + "/" + slug
     en_url = SITE + "/en/" + slug
     escaped_title = html.escape(title)
