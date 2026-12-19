@@ -58,3 +58,15 @@ Location: Langxi Economic Development Zone, Xuancheng, Anhui, China (sales offic
 - [H13 模具钢供应商](https://www.lxshengda.com/h13-die-steel-supplier.html)：宝钢 H13 圆钢、锻件与热处理件的供货形态、检验范围与询价要点
 - [飞轮储能转子锻件厂家](https://www.lxshengda.com/flywheel-rotor-forging-manufacturer.html)：按图定制转子、转轴及配套盘件，10⁷ 周次高周疲劳验证与全流程 UT
 - [25Cr2Ni4MoV 锻件厂家](https://www.lxshengda.com/25cr2ni4mov-forgings.html)：轴类、饼环类、转子类锻件，成分窗口与采购验收要点
+
+## Printable RFQ checklists (PDF)
+
+- [H13 Die Steel — RFQ Checklist](https://www.lxshengda.com/downloads/h13-rfq-checklist-en.pdf)
+- [Flywheel Rotor Forgings — RFQ Checklist](https://www.lxshengda.com/downloads/flywheel-rfq-checklist-en.pdf)
+- [25Cr2Ni4MoV Forgings — RFQ Checklist](https://www.lxshengda.com/downloads/25cr-rfq-checklist-en.pdf)
+
+## 可打印询价清单（PDF）
+
+- [H13 模具钢 — 询价清单](https://www.lxshengda.com/downloads/h13-rfq-checklist-zh.pdf)
+- [飞轮储能转子锻件 — 询价清单](https://www.lxshengda.com/downloads/flywheel-rfq-checklist-zh.pdf)
+- [25Cr2Ni4MoV 锻件 — 询价清单](https://www.lxshengda.com/downloads/25cr-rfq-checklist-zh.pdf)
