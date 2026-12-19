@@ -1909,6 +1909,49 @@ def patch_article_inbound_links():
         print("article inbound link added:", rel)
 
 
+def patch_products_page_links():
+    """从产品总览的高流量产品卡再补 3 个采购页入口（中英各 3 个）。"""
+    plan = {
+        "products.html": [
+            ("h13.html", "../", "h13-die-steel-supplier.html", "H13 模具钢供应商采购页 →", "H13 steel supplier page →"),
+            ("flywheel-rotor.html", "../", "flywheel-rotor-forging-manufacturer.html", "飞轮储能转子锻件厂家采购页 →", "Flywheel rotor forging manufacturer page →"),
+            ("forgings.html", "../", "25cr2ni4mov-forgings.html", "25Cr2Ni4MoV 锻件 →", "25Cr2Ni4MoV forgings →"),
+        ],
+        "en/products.html": [
+            ("h13.html", "../", "h13-die-steel-supplier.html", "H13 模具钢供应商采购页 →", "H13 steel supplier page →"),
+            ("flywheel-rotor.html", "../", "flywheel-rotor-forging-manufacturer.html", "飞轮储能转子锻件厂家采购页 →", "Flywheel rotor forging manufacturer page →"),
+            ("forgings.html", "../", "25cr2ni4mov-forgings.html", "25Cr2Ni4MoV 锻件 →", "25Cr2Ni4MoV forgings →"),
+        ],
+    }
+    for rel, entries in plan.items():
+        path = HERE / rel
+        text = path.read_text(encoding="utf-8")
+        if "data-lp-product" in text:
+            continue
+        is_en = rel.startswith("en/")
+        for source_href, _prefix, target, zh_label, en_label in entries:
+            # 产品页目录层级不同：根目录页面用相对根链接，en/ 页面同目录。
+            target_href = target if is_en else target
+            pat = re.compile(
+                r'<div class="p-more"><a[^>]*href="' + re.escape(source_href) + r'">[^<]*</a></div>'
+            )
+            m = pat.search(text)
+            if not m:
+                print("product p-more not found:", rel, source_href)
+                continue
+            old_block = m.group(0)
+            visible = en_label if is_en else zh_label
+            extra = (
+                '　·　<a data-lp-product="1" '
+                f'data-en="{html.escape(en_label, quote=True)}" data-zh="{html.escape(zh_label, quote=True)}" '
+                f'href="{target_href}">{visible}</a>'
+            )
+            new_block = old_block[:-6] + extra + "</div>"
+            text = text.replace(old_block, new_block, 1)
+        write_text(path, text)
+        print("products page procurement links added:", rel)
+
+
 def main():
     write_pages()
     update_sitemap_xml()
@@ -1916,6 +1959,7 @@ def main():
     update_llms()
     patch_existing_pages()
     patch_article_inbound_links()
+    patch_products_page_links()
     # 让全站已有的 style.css / main.js / landing.css / tracking.js 引用
     # 都带上当前内容哈希版本，避免 24h 浏览器缓存继续用旧脚本。
     import bump_assets
