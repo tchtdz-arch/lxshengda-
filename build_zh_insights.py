@@ -171,6 +171,7 @@ def build_article(a, header, footer, lightbox, scripts):
 <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
 <meta content="telephone=no" name="format-detection"/>
 <link href="../../assets/style.css" rel="stylesheet"/>
+<script async src="/tracking.js"></script>
 <meta content="article" property="og:type"/>
 <meta content="{SITE_NAME}" property="og:site_name"/>
 <meta content="{a['seo_title']}" property="og:title"/>
@@ -263,6 +264,7 @@ def build_hub(header, footer, lightbox, scripts):
 <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
 <meta content="telephone=no" name="format-detection"/>
 <link href="assets/style.css" rel="stylesheet"/>
+<script async src="/tracking.js"></script>
 <meta content="website" property="og:type"/>
 <meta content="{SITE_NAME}" property="og:site_name"/>
 <meta content="技术文章 | 锻件选材、标准与检测知识" property="og:title"/>

@@ -369,6 +369,7 @@ def build_article(a, header, footer, lightbox, scripts):
 <link rel="alternate" hreflang="zh-CN" href="{zh_url}">
 <link rel="alternate" hreflang="x-default" href="{SITE}/en/insights/{a['slug']}.html">
 <link rel="stylesheet" href="../../assets/style.css">
+<script async src="/tracking.js"></script>
 <script type="application/ld+json">
 {article_json(a)}
 </script>
@@ -462,6 +463,7 @@ def build_hub(header, footer, lightbox, scripts):
 <link rel="alternate" hreflang="en" href="{SITE}/en/insights.html">
 <link rel="alternate" hreflang="x-default" href="{SITE}/en/insights.html">
 <link rel="stylesheet" href="../assets/style.css">
+<script async src="/tracking.js"></script>
 {hub_jsonld}</head>
 <body>
 {header}

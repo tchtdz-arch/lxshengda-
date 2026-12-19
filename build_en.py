@@ -77,7 +77,7 @@ def is_page_link(v):
 
 def needs_up(v):
     """根级静态资源需要加 ../（忽略 ?v= 等查询串）"""
-    if not v or v.startswith(("#", "http", "mailto:", "tel:", "//", "data:")):
+    if not v or v.startswith(("#", "http", "mailto:", "tel:", "//", "/", "data:")):
         return False
     bare = v.split("?", 1)[0].split("#", 1)[0]
     if bare.startswith("assets/"):
