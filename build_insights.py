@@ -304,6 +304,8 @@ def load_shell(deeper=True):
         return frag
     if deeper:
         header, footer, lightbox = up(header), up(footer), up(lightbox)
+        # 文章页比 en/ 深一级：语言切换的「中文」不能再指到 en/，要回到中文站首页。
+        header = header.replace('href="../" id="langToggle"', 'href="../../" id="langToggle"')
     return header, footer, lightbox, scripts
 
 
