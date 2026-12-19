@@ -36,6 +36,7 @@
 .lp-bridge{margin:14px 0 0;padding:10px 14px;background:#f7f8fb;border:1px solid #e8eaf0;border-radius:10px;font-size:13.5px;line-height:1.7;color:#5A6478}
 .lp-bridge a{color:#1B4F9C;font-weight:600}
 .lp-bridge a:hover{text-decoration:underline}
+.lp-mobile-cta{display:none}
 @media(max-width:960px){
   .lp-hero .hero-inner{grid-template-columns:1fr;gap:32px}
   .lp-hero h1{font-size:34px}
@@ -47,4 +48,12 @@
   .lp-rfq h2{font-size:18px}
   .lp-cta-actions .btn{width:auto}
   .lp-gallery .pg-item{height:150px}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+  .lp-mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:80;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(16,26,41,.98);border-top:1px solid rgba(255,255,255,.14);box-shadow:0 -8px 24px rgba(0,0,0,.3)}
+  .lp-mobile-cta .btn{display:inline-flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;padding:10px 10px;font-size:13px;line-height:1.25;white-space:nowrap}
+  .lp-mobile-cta .btn-primary{flex:1.25 1 0}
+}
+@media(max-width:360px){
+  .lp-mobile-cta{gap:6px;padding-left:8px;padding-right:8px}
+  .lp-mobile-cta .btn{font-size:12px;padding:9px 8px}
 }

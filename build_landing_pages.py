@@ -332,6 +332,17 @@ def render_document(*, lang, slug, title, desc, keywords, og_image, main_html, f
         xlink_text = '本页另有英文版本 · <a href="en/' + slug + '">English version →</a>'
     else:
         xlink_text = 'Also available in Chinese · <a href="../' + slug + '">中文版</a>'
+    prefix = "" if lang == "zh" else "../"
+    if lang == "zh":
+        mobile_cta = f'''<div class="lp-mobile-cta" aria-label="快速询价与资料">
+<a class="btn btn-primary" href="contact.html#inquiryForm">获取报价 →</a>
+<a class="btn btn-ghost" href="{prefix}downloads/{CHECKLIST_BY_SLUG[slug]}-zh.pdf" download data-cta="rfq_checklist_download">询价清单 ↓</a>
+</div>'''
+    else:
+        mobile_cta = f'''<div class="lp-mobile-cta" aria-label="Quick inquiry and checklist">
+<a class="btn btn-primary" href="contact.html#inquiryForm">Request a quote →</a>
+<a class="btn btn-ghost" href="{prefix}downloads/{CHECKLIST_BY_SLUG[slug]}-en.pdf" download data-cta="rfq_checklist_download">RFQ checklist ↓</a>
+</div>'''
 
     return f'''<!DOCTYPE html>
 <html lang="{lang_attr}">
@@ -384,6 +395,7 @@ def render_document(*, lang, slug, title, desc, keywords, og_image, main_html, f
 <div class="xlink-note">{xlink_text}</div>
 </div></section>
 {footer_html(lang, slug)}
+{mobile_cta}
 {tail_html(lang)}
 </body>
 </html>
