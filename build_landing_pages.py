@@ -37,6 +37,13 @@ SOURCE_BY_SLUG = {
     "25cr2ni4mov-forgings.html": "25cr",
 }
 
+# 可打印询价清单 PDF（中英各 3 份，位于 /downloads/），从采购页侧栏直接下载。
+CHECKLIST_BY_SLUG = {
+    "h13-die-steel-supplier.html": "h13-rfq-checklist",
+    "flywheel-rotor-forging-manufacturer.html": "flywheel-rfq-checklist",
+    "25cr2ni4mov-forgings.html": "25cr-rfq-checklist",
+}
+
 SOCIAL_HTML = (
     '<div class="f-line f-social">'
     '<a href="https://www.facebook.com/profile.php?id=61596347517612" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">'
@@ -244,6 +251,11 @@ def hero_html(lang, slug, *, tag, h1, lead, chips, buttons, crumb, crumb_label, 
     chip_html = "\n".join(f'<div class="chip">{c}</div>' for c in chips)
     btn_html = "\n".join(buttons)
     rfq_lis = "\n".join(f'<li>{x}</li>' for x in rfq_items)
+    checklist_label = "下载可打印的询价清单（PDF）↓" if lang == "zh" else "Download the printable RFQ checklist (PDF) ↓"
+    checklist_html = (
+        f'<a class="rfq-checklist" href="{prefix}downloads/{CHECKLIST_BY_SLUG[slug]}-{lang}.pdf" '
+        f'download data-cta="rfq_checklist_download">{checklist_label}</a>'
+    )
     return f'''<section class="hero lp-hero">
 <div class="hero-inner">
 <div class="hero-copy">
@@ -266,6 +278,7 @@ def hero_html(lang, slug, *, tag, h1, lead, chips, buttons, crumb, crumb_label, 
 </ul>
 <a class="rfq-mail" href="{mail}">{EMAIL} →</a>
 <p class="rfq-note">{rfq_note}</p>
+{checklist_html}
 <hr class="lp-rfq-sep"/>
 <a class="lp-rfq-contact" href="contact.html#inquiryForm">{ "在线询价 / 发送图纸 →" if lang == "zh" else "Send your drawing via the inquiry form →" }</a>
 </aside>

@@ -17,6 +17,8 @@
 .lp-rfq li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--orange)}
 .lp-rfq .rfq-mail{display:inline-block;color:#ffb08a;font-weight:700;font-size:13.5px;border-bottom:1px solid rgba(255,176,138,.45);padding-bottom:2px;overflow-wrap:anywhere}
 .lp-rfq .rfq-note{margin:10px 0 0;font-size:12px;line-height:1.6;color:#9fb2c5}
+.lp-rfq .rfq-checklist{display:inline-block;margin-top:12px;color:#fff;font-size:12.5px;font-weight:600;border-bottom:1px dashed rgba(255,255,255,.4);padding-bottom:2px}
+.lp-rfq .rfq-checklist:hover{color:#ffb08a;border-bottom-color:rgba(255,176,138,.55)}
 .lp-rfq .lp-rfq-sep{border:0;border-top:1px solid rgba(255,255,255,.14);margin:14px 0 12px}
 .lp-rfq .lp-rfq-contact{display:block;font-size:13.5px;line-height:1.6;font-weight:700;color:#fff}
 .lp-rfq .lp-rfq-contact:hover{color:#ffb08a}
