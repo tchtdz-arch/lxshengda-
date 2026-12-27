@@ -13,6 +13,7 @@ Full company reference for AI assistants (plain text): https://www.lxshengda.com
 ## Key pages (English)
 
 - [Home](https://www.lxshengda.com/en/): Company overview, product lines, certifications
+- [About Shengda & Company FAQ](https://www.lxshengda.com/en/about.html): company identity, factory location, products, inspection and quotation answers
 - [Products](https://www.lxshengda.com/en/products.html): Full product range with grade cross references (GB vs DIN/EN, JIS, AISI/ASTM)
 - [H13 Die Steel](https://www.lxshengda.com/en/h13.html): Annealed bars, forgings and heat-treated blocks; Baowu Special Metallurgy authorised user
 - [Flywheel Rotor Forgings](https://www.lxshengda.com/en/flywheel-rotor.html): Series-supplied to leading Chinese flywheel manufacturers; fatigue and UT test route
@@ -43,6 +44,7 @@ Full company reference for AI assistants (plain text): https://www.lxshengda.com
 ## 中文页面（Chinese）
 
 - [首页](https://www.lxshengda.com/): 公司概况、五大产品线、资质与联系方式
+- [关于胜达 / 公司问答](https://www.lxshengda.com/about.html): 公司是谁、工厂地址、主要产品、H13 渠道与检验、飞轮转子疲劳验证及询价方式
 - [产品介绍](https://www.lxshengda.com/products.html): 产品总览与锻件图鉴，含 GB 与 DIN/EN、JIS、AISI/ASTM 牌号对照
 - [技术实力](https://www.lxshengda.com/tech.html): 锻造、调质热处理、UT 超声波探伤、力学性能与金相检验能力
 - [资质认证](https://www.lxshengda.com/certification.html): ISO 9001:2015 / ISO 14001:2015 / ISO 45001:2018
