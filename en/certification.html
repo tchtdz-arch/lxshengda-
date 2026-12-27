@@ -77,6 +77,82 @@
   ]
 }
 </script>
+<!-- Credential ownership graph: machine-readable separation of the two organizations -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.lxshengda.com/#organization",
+      "name": "Langxi Shengda Forging Co., Ltd.",
+      "alternateName": "郎溪胜达锻造有限公司",
+      "url": "https://www.lxshengda.com/en/",
+      "description": "A forging manufacturer in Langxi Economic Development Zone, Xuancheng, Anhui, China, supplying H13 die steel, flywheel energy storage rotor forgings and custom forgings. The Shanghai High-tech Enterprise, Shanghai SRDI Enterprise and Baowu Special Metallurgy round-bar user credentials are not held by Langxi Shengda alone.",
+      "hasCredential": [
+        {
+          "@type": "Certification",
+          "name": "ISO 9001:2015",
+          "description": "Joint certification of Shanghai Yuhong Mould Materials Co., Ltd. and Langxi Shengda Forging Co., Ltd., covering forging, heat treatment and precision machining of steel forgings."
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 14001:2015",
+          "description": "Joint certification of Shanghai Yuhong Mould Materials Co., Ltd. and Langxi Shengda Forging Co., Ltd., covering environmental management of the forging plant."
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 45001:2018",
+          "description": "Joint certification of Shanghai Yuhong Mould Materials Co., Ltd. and Langxi Shengda Forging Co., Ltd., covering occupational health and safety management of the forging plant."
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.lxshengda.com/#organization-shanghai-yuhong",
+      "name": "Shanghai Yuhong Mould Materials Co., Ltd.",
+      "alternateName": "上海禹鸿模具材料有限公司",
+      "description": "An affiliated company under common control with Langxi Shengda Forging Co., Ltd. It is not a parent company and does not hold equity in Langxi Shengda. The Shanghai High-tech Enterprise, Shanghai SRDI Enterprise and Baowu Special Metallurgy round-bar user credentials are held by Shanghai Yuhong.",
+      "disambiguatingDescription": "Shanghai Yuhong and Langxi Shengda are affiliated companies under common control, not a parent-subsidiary pair.",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Shanghai High-tech Enterprise",
+          "identifier": "GR202431003111",
+          "description": "Certified in 2024; held by Shanghai Yuhong Mould Materials Co., Ltd., not by Langxi Shengda Forging Co., Ltd."
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Shanghai SRDI Enterprise",
+          "description": "Valid 2025–2028; held by Shanghai Yuhong Mould Materials Co., Ltd., not by Langxi Shengda Forging Co., Ltd."
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Baowu Special Metallurgy round-bar user authorisation",
+          "identifier": "BT2627-140YX",
+          "expires": "2027-02-28",
+          "description": "Held by Shanghai Yuhong Mould Materials Co., Ltd. Langxi Shengda is not the authorisation holder and supplies Baosteel H13 only through that authorised channel."
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 9001:2015",
+          "description": "Joint certification of Shanghai Yuhong Mould Materials Co., Ltd. and Langxi Shengda Forging Co., Ltd., covering forging, heat treatment and precision machining of steel forgings."
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 14001:2015",
+          "description": "Joint certification of Shanghai Yuhong Mould Materials Co., Ltd. and Langxi Shengda Forging Co., Ltd., covering environmental management of the forging plant."
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 45001:2018",
+          "description": "Joint certification of Shanghai Yuhong Mould Materials Co., Ltd. and Langxi Shengda Forging Co., Ltd., covering occupational health and safety management of the forging plant."
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="site-header">

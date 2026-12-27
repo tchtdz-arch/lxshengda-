@@ -79,6 +79,82 @@
   ]
 }
 </script>
+<!-- Credential ownership graph: machine-readable separation of the two organizations -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.lxshengda.com/#organization",
+      "name": "郎溪胜达锻造有限公司",
+      "alternateName": "Langxi Shengda Forging Co., Ltd.",
+      "url": "https://www.lxshengda.com/",
+      "description": "位于安徽省宣城市郎溪经济开发区的锻件制造商，主营H13模具钢、飞轮储能转子锻件及各类锻件。上海市高新技术企业、上海市专精特新企业、宝武特冶圆棒协议用户授权均不由郎溪胜达单独持有。",
+      "hasCredential": [
+        {
+          "@type": "Certification",
+          "name": "ISO 9001:2015",
+          "description": "上海禹鸿与郎溪胜达联合认证，覆盖钢质锻件的锻造、热处理与精密加工。"
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 14001:2015",
+          "description": "上海禹鸿与郎溪胜达联合认证，覆盖锻造工厂的环境管理。"
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 45001:2018",
+          "description": "上海禹鸿与郎溪胜达联合认证，覆盖锻造工厂的职业健康与安全管理。"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.lxshengda.com/#organization-shanghai-yuhong",
+      "name": "上海禹鸿模具材料有限公司",
+      "alternateName": "Shanghai Yuhong Mould Materials Co., Ltd.",
+      "description": "与郎溪胜达锻造有限公司同受实际控制人控制的关联公司，并非母公司，也不持有郎溪胜达股权。上海市高新技术企业、上海市专精特新企业及宝武特冶圆棒协议用户授权由上海禹鸿持有。",
+      "disambiguatingDescription": "上海禹鸿与郎溪胜达是同一实际控制人下的关联公司，不是母子公司。",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "上海市高新技术企业",
+          "identifier": "GR202431003111",
+          "description": "2024年认定；持有人为上海禹鸿模具材料有限公司，不是郎溪胜达锻造有限公司。"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "上海市专精特新企业",
+          "description": "有效期2025–2028；持有人为上海禹鸿模具材料有限公司，不是郎溪胜达锻造有限公司。"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "宝武特冶圆棒协议用户授权",
+          "identifier": "BT2627-140YX",
+          "expires": "2027-02-28",
+          "description": "授权持有人为上海禹鸿模具材料有限公司。郎溪胜达不是授权持有人，仅通过该授权渠道供应宝钢H13。"
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 9001:2015",
+          "description": "上海禹鸿与郎溪胜达联合认证，覆盖钢质锻件的锻造、热处理与精密加工。"
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 14001:2015",
+          "description": "上海禹鸿与郎溪胜达联合认证，覆盖锻造工厂的环境管理。"
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 45001:2018",
+          "description": "上海禹鸿与郎溪胜达联合认证，覆盖锻造工厂的职业健康与安全管理。"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="site-header">
