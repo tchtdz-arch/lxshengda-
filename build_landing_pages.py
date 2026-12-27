@@ -863,8 +863,8 @@ def flywheel_zh():
             "中心取样试样按 GB/T 3075-2021 做应力控制疲劳试验：最大应力 700 MPa、应力比 0.25、正弦波加载，全部试样循环 10,000,000 周次未断裂，判定通过。",
         ),
         (
-            "可以供应哪些材料和配套件？",
-            "可为飞轮储能装置供应转子锻件、转轴及配套盘件，材质覆盖 25Cr2Ni4MoV 等转子用钢；也可按你的技术条件评审其它材料。",
+            "胜达锻造的飞轮储能转子锻件用什么材料？",
+            "可为飞轮储能装置供应转子锻件、转轴及配套盘件，采用的转子用钢包括 25Cr2Ni4MoV；具体材料按客户图纸和技术条件确认，也可评审其它材质。",
         ),
         (
             "询价飞轮转子需要提供什么？",
@@ -1047,8 +1047,8 @@ def flywheel_en():
             "Centre-sampled specimens passed 10,000,000 cycles without failure under stress-controlled testing to GB/T 3075-2021: maximum stress 700 MPa, stress ratio 0.25 and sine-wave loading.",
         ),
         (
-            "What materials and matching parts can you supply?",
-            "We supply flywheel rotor forgings, rotor shafts and matching discs for flywheel energy storage systems, with rotor steels including 25Cr2Ni4MoV. Other grades can be reviewed against your technical conditions.",
+            "What material does Shengda use for flywheel rotor forgings?",
+            "Shengda supplies flywheel rotor forgings, rotor shafts and matching discs in rotor steels including 25Cr2Ni4MoV. The final material grade is confirmed against the drawing and technical conditions; other grades can be reviewed.",
         ),
         (
             "What do you need to quote a custom flywheel rotor?",
