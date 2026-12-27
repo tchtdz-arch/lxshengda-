@@ -1,4 +1,4 @@
-# 郎溪胜达锻造有限公司 · Langxi Shengda Forging Co., Ltd.
+﻿# 郎溪胜达锻造有限公司 · Langxi Shengda Forging Co., Ltd.
 
 > 中文常用名：胜达锻造。郎溪胜达锻造有限公司成立于 2010 年，位于安徽省宣城市郎溪经济开发区，主营 H13 模具钢、飞轮储能转子锻件及各类锻件，提供锻造、热处理与精密加工一体化服务。
 
@@ -65,7 +65,7 @@ Full company reference for AI assistants (plain text): https://www.lxshengda.com
 - [H13 模具钢供应商](https://www.lxshengda.com/h13-die-steel-supplier.html)：宝钢 H13 圆钢、锻件与热处理件的供货形态、检验范围、锻件厂家选择要点与询价要点
 - [飞轮储能转子锻件厂家](https://www.lxshengda.com/flywheel-rotor-forging-manufacturer.html)：按图定制转子、转轴及配套盘件，材料选择、厂家选择要点、10⁷ 周次高周疲劳验证与全流程 UT
 - [25Cr2Ni4MoV 锻件厂家](https://www.lxshengda.com/25cr2ni4mov-forgings.html)：轴类、饼环类、转子类锻件，成分窗口与采购验收要点
-- [转轴锻件定制加工与来图锻件加工厂家](https://www.lxshengda.com/forgings.html)：按图定制阶梯轴、法兰轴及轴类、环形、饼类、模块锻件，覆盖42CrMo、4140、40Cr、35CrMo、45#等牌号；UT与力学报告
+- [安徽转轴锻件定制加工与来图锻件加工厂家](https://www.lxshengda.com/forgings.html)：按图定制阶梯轴、法兰轴及轴类、环形、饼类、模块锻件，覆盖42CrMo、4140、40Cr、35CrMo、45#等牌号；UT与力学报告
 
 ## Printable RFQ checklists (PDF)
 

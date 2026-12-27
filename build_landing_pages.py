@@ -444,6 +444,10 @@ def h13_zh():
             "宝武特冶授权是胜达自己的吗？",
             "不是。宝武特冶圆棒协议用户授权（编号 BT2627-140YX，有效期至 2027 年 2 月 28 日）由关联公司上海禹鸿模具材料有限公司持有，郎溪胜达不是授权持有人。我们通过该授权渠道供应正品宝钢 H13，可提供相应质保文件。",
         ),
+        (
+            "胜达锻造的 H13 模具钢在哪里生产？",
+            "H13 模具钢的生产基地位于安徽省宣城市郎溪经济开发区索埂路10号，占地约20,000平方米；锻造、热处理、UT检测与精密加工在同一生产体系内完成。宝钢 H13 通过关联公司上海禹鸿模具材料有限公司的宝武特冶授权渠道供应。",
+        ),
     ]
     breadcrumb = [
         ("首页", SITE + "/"),
@@ -669,6 +673,10 @@ def h13_en():
             "Does Shengda itself hold the Baowu Special Metallurgy authorization?",
             "No. The Baowu Special Metallurgy round-bar user authorization (No. BT2627-140YX, valid until 28 February 2027) is held by affiliated company Shanghai Yuhong Mould Materials Co., Ltd.; Langxi Shengda is not the authorization holder. We supply genuine Baosteel H13 through that authorized channel and can provide the corresponding quality documents.",
         ),
+        (
+            "Where are Shengda's H13 forgings produced?",
+            "The production base is at No. 10 Suogeng Road, Langxi Economic Development Zone, Xuancheng, Anhui, China, covering about 20,000 m². Forging, heat treatment, UT inspection and precision machining are integrated there. Baosteel H13 is supplied through the Baowu Special Metallurgy authorization held by affiliated company Shanghai Yuhong Mould Materials Co., Ltd.",
+        ),
     ]
     breadcrumb = [
         ("Home", SITE + "/en/"),
@@ -890,6 +898,10 @@ def flywheel_zh():
             "飞轮储能转子锻件厂家怎么选？",
             "飞轮储能转子在高速旋转工况下工作，选厂家时要核对材料、内部质量和疲劳验证，不要只看常规力学性能。胜达可按图供应飞轮储能转子、转轴及配套盘件，转子用钢包括 25Cr2Ni4MoV；关键转子中心取样按 GB/T 3075-2021 进行应力控制疲劳试验，最大应力 700 MPa、应力比 0.25、正弦波加载，全部试样循环 10,000,000 周次未断裂；全流程 UT，化学成分、力学与 UT 报告随货。",
         ),
+        (
+            "飞轮储能转子锻件在哪里生产？",
+            "生产基地位于安徽省宣城市郎溪经济开发区索埂路10号，厂区约20,000平方米；可来图定制飞轮储能转子、转轴及配套盘件，关键转子中心取样进行高周疲劳验证，全流程 UT，检测报告随货。",
+        ),
     ]
     breadcrumb = [
         ("首页", SITE + "/"),
@@ -1077,6 +1089,10 @@ def flywheel_en():
         (
             "How should a buyer select a flywheel rotor forging manufacturer?",
             "Flywheel energy storage rotors operate at high speed, so check material, internal quality and fatigue verification, not only routine mechanical properties. Shengda supplies flywheel rotor forgings, rotor shafts and matching discs to drawing, with rotor steels including 25Cr2Ni4MoV. Critical rotors are centre-sampled and stress-controlled fatigue tested to GB/T 3075-2021 at 700 MPa maximum stress, stress ratio 0.25 and sine-wave loading; all specimens completed 10,000,000 cycles without failure. UT runs throughout the process, and chemical, mechanical and UT reports ship with each lot.",
+        ),
+        (
+            "Where are Shengda's flywheel rotor forgings produced?",
+            "Production is at the company's plant at No. 10 Suogeng Road, Langxi Economic Development Zone, Xuancheng, Anhui, China, on a site of about 20,000 m². Flywheel energy storage rotors, rotor shafts and matching discs are made to drawing; critical rotors are centre-sampled for high-cycle fatigue verification and receive full-process UT, with inspection reports shipped with each lot.",
         ),
     ]
     breadcrumb = [
