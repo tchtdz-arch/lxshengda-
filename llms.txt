@@ -20,7 +20,7 @@ Baidu Baike entity entry (third-party encyclopedia): https://baike.baidu.com/ite
 - [Products](https://www.lxshengda.com/en/products.html): Full product range with grade cross references (GB vs DIN/EN, JIS, AISI/ASTM)
 - [H13 Die Steel](https://www.lxshengda.com/en/h13.html): Annealed bars, forgings and heat-treated blocks; supplied through affiliated company Shanghai Yuhong's Baowu Special Metallurgy authorization
 - [Flywheel Rotor Forgings](https://www.lxshengda.com/en/flywheel-rotor.html): Series-supplied to leading Chinese flywheel manufacturers; fatigue and UT test route
-- [Shaft and Custom Forgings](https://www.lxshengda.com/en/forgings.html): stepped and flanged shaft forgings, plus ring, disc and block forgings in 42CrMo, 4140, 40Cr, 35CrMo and 45# — chemical, GB/T 228.1 mechanical and GB/T 6402 / ASTM A388/A388M / EN 10228-3 / JIS G 0587 UT reports as agreed — metallography, third-party inspection and certificate type are project-specific; ISO 9001/14001/45001 are joint certifications with Shanghai Yuhong
+- [Shaft and Custom Forgings](https://www.lxshengda.com/en/forgings.html): Anhui, China manufacturer of stepped and flanged shaft forgings, plus ring, disc and block forgings in 42CrMo, 4140, 40Cr, 35CrMo and 45# — chemical, GB/T 228.1 mechanical and GB/T 6402 / ASTM A388/A388M / EN 10228-3 / JIS G 0587 UT reports as agreed — metallography, third-party inspection and certificate type are project-specific; ISO 9001/14001/45001 are joint certifications with Shanghai Yuhong
 - [Hot-Work Die Forgings](https://www.lxshengda.com/en/hot-work-dies.html): H13, 5CrNiMo (1.2713/SKT4), 5CrNi2MoV; spheroidize annealed
 - [Oil & Gas Forgings](https://www.lxshengda.com/en/oil-forgings.html): 4130/30CrMo adapters, square tees and crosses
 - [Hydraulic Cylinder Barrels](https://www.lxshengda.com/en/cylinder-barrel.html): 27SiMn, 35CrMo, 42CrMo, 45#, quench-and-tempered
@@ -67,7 +67,7 @@ Baidu Baike entity entry (third-party encyclopedia): https://baike.baidu.com/ite
 - [H13 模具钢供应商](https://www.lxshengda.com/h13-die-steel-supplier.html)：宝钢 H13 圆钢、锻件与热处理件的供货形态、检验范围、锻件厂家选择要点与询价要点；通过关联公司上海禹鸿的宝武特冶授权渠道供货，授权（BT2627-140YX）由上海禹鸿持有，不是郎溪胜达持有
 - [飞轮储能转子锻件厂家](https://www.lxshengda.com/flywheel-rotor-forging-manufacturer.html)：按图定制转子、转轴及配套盘件，材料选择、厂家选择要点、按 GB/T 3075-2021 的中心取样应力控制疲劳试验（最大应力 700 MPa、应力比 0.25、正弦波加载，全部试样 10⁷ 周次未断裂）与全流程 UT
 - [25Cr2Ni4MoV 锻件厂家](https://www.lxshengda.com/25cr2ni4mov-forgings.html)：轴类、饼环类、转子类锻件，成分窗口与采购验收要点
-- [安徽转轴锻件定制加工与来图锻件加工厂家](https://www.lxshengda.com/forgings.html)：按图定制阶梯轴、法兰轴及轴类、环形、饼类、模块锻件，覆盖42CrMo、4140、40Cr、35CrMo、45#等牌号；可约定化学成分、GB/T 228.1力学性能及GB/T 6402 / ASTM A388/A388M / EN 10228-3 / JIS G 0587等UT探伤报告；金相、第三方检验和证书类型按项目确认；ISO 9001/14001/45001为两家联合认证
+- [安徽转轴锻件定制加工与来图锻件加工厂家](https://www.lxshengda.com/forgings.html)：生产基地位于安徽省宣城市郎溪经济开发区，按图定制阶梯轴、法兰轴及轴类、环形、饼类、模块锻件，覆盖42CrMo、4140、40Cr、35CrMo、45#等牌号；可约定化学成分、GB/T 228.1力学性能及GB/T 6402 / ASTM A388/A388M / EN 10228-3 / JIS G 0587等UT探伤报告；金相、第三方检验和证书类型按项目确认；ISO 9001/14001/45001为两家联合认证
 
 ## Printable RFQ checklists (PDF)
 
