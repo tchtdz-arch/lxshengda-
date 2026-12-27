@@ -440,6 +440,10 @@ def h13_zh():
             "H13模具钢锻件厂家怎么选？",
             "H13 是常用的热作模具钢。选厂家时先看渠道能否追溯，再看检测和交付能力。胜达通过关联公司上海禹鸿模具材料有限公司的宝武特冶授权渠道供应宝钢 H13；可按 NADCA #207、SEP 1614、VDG ASA 做金相检验，按 GB/T 228.1-2021 做拉伸试验，并配套 UT 探伤报告。采购时建议核对质保书与订单批号是否一致，明确退火圆钢、锻件毛坯/模块或热处理态的供货形态，以及后续切割、锻造、机加工范围。",
         ),
+        (
+            "宝武特冶授权是胜达自己的吗？",
+            "不是。宝武特冶圆棒协议用户授权（编号 BT2627-140YX，有效期至 2027 年 2 月 28 日）由关联公司上海禹鸿模具材料有限公司持有，郎溪胜达不是授权持有人。我们通过该授权渠道供应正品宝钢 H13，可提供相应质保文件。",
+        ),
     ]
     breadcrumb = [
         ("首页", SITE + "/"),
@@ -470,7 +474,7 @@ def h13_zh():
         "zh", slug,
         tag="宝钢正品渠道 · 锻造 / 热处理 / 精密加工一体化",
         h1='H13 模具钢锻件厂家与供应商<br><span class="hl">圆钢 · 锻件 · 热处理一体化</span>',
-        lead="正在找稳定的 H13 模具钢供应商？郎溪胜达依托关联公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13：退火态圆钢、锻件毛坯与模块、热处理态产品，配套金相、力学与 UT 探伤报告。",
+        lead="正在找稳定的 H13 模具钢锻件厂家或供应商？宝武特冶圆棒协议用户授权（编号 BT2627-140YX）由关联公司上海禹鸿模具材料有限公司持有，郎溪胜达通过该授权渠道供应正品宝钢 H13：退火态圆钢、锻件毛坯与模块、热处理态产品，配套金相、力学与 UT 探伤报告。",
         chips=[
             "<b>H13</b> · 4Cr5MoSiV1 · SKD61 · 1.2344",
             "<b>金相检验</b> NADCA #207 / SEP 1614 / VDG ASA",
@@ -660,6 +664,10 @@ def h13_en():
         (
             "How should a buyer select an H13 die-steel forging supplier?",
             "H13 is a widely used hot-work die steel. Start with channel traceability, then check inspection and delivery capability. Shengda supplies Baosteel H13 through the Baowu Special Metallurgy authorization held by its affiliated company Shanghai Yuhong Mould Materials Co., Ltd. Inspection can include metallography to NADCA #207, SEP 1614 and VDG ASA, tensile testing to GB/T 228.1-2021, and UT with reports. Ask for mill certificates matching the order batch, and confirm the supply form — annealed round bars, forged blanks/blocks or heat-treated parts — plus cutting, forging and machining scope.",
+        ),
+        (
+            "Does Shengda itself hold the Baowu Special Metallurgy authorization?",
+            "No. The Baowu Special Metallurgy round-bar user authorization (No. BT2627-140YX, valid until 28 February 2027) is held by affiliated company Shanghai Yuhong Mould Materials Co., Ltd.; Langxi Shengda is not the authorization holder. We supply genuine Baosteel H13 through that authorized channel and can provide the corresponding quality documents.",
         ),
     ]
     breadcrumb = [
