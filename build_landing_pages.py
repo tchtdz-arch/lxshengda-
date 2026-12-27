@@ -418,7 +418,7 @@ def h13_zh():
     faqs = [
         (
             "你们供应的是正品宝钢 H13 吗？",
-            "是。我们依托母公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13 圆钢、锻件及热处理态产品，并可提供相应质保文件。",
+            "是。我们依托关联公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13 圆钢、锻件及热处理态产品，并可提供相应质保文件。",
         ),
         (
             "SKD61、1.2344 或 4Cr5MoSiV1 的订单可以对接吗？",
@@ -466,7 +466,7 @@ def h13_zh():
         "zh", slug,
         tag="宝钢正品渠道 · 锻造 / 热处理 / 精密加工一体化",
         h1='H13 模具钢供应商<br><span class="hl">圆钢 · 锻件 · 热处理一体化</span>',
-        lead="正在找稳定的 H13 模具钢供应商？郎溪胜达依托母公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13：退火态圆钢、锻件毛坯与模块、热处理态产品，配套金相、力学与 UT 探伤报告。",
+        lead="正在找稳定的 H13 模具钢供应商？郎溪胜达依托关联公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13：退火态圆钢、锻件毛坯与模块、热处理态产品，配套金相、力学与 UT 探伤报告。",
         chips=[
             "<b>H13</b> · 4Cr5MoSiV1 · SKD61 · 1.2344",
             "<b>金相检验</b> NADCA #207 / SEP 1614 / VDG ASA",
@@ -502,7 +502,7 @@ def h13_zh():
         + adv_grid([
             (
                 "宝钢正品渠道",
-                "依托母公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13，来源可查、质保文件齐全。",
+                "依托关联公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13，来源可查、质保文件齐全。",
             ),
             (
                 "金相检验把关",
@@ -559,9 +559,9 @@ def h13_zh():
         + '\n<p class="grade-note">※ 牌号对照仅供选材参考，最终以合同约定标准、化学成分及质保书为准。</p>\n'
         + '<p class="lp-center-note"><a href="h13.html">查看 H13 产品详情与完整检验说明 →</a>　·　<a href="insights/h13-1-2344-skd61-difference.html">阅读牌号对照技术文章 →</a></p>\n'
         + '<div class="product-gallery lp-gallery">\n'
-        + '<div class="pg-item"><img alt="宝武特冶授权证明 · 上海禹鸿模具材料有限公司为宝武特种冶金有限公司圆棒协议用户" class="zoomable" data-zh-cap="宝武特冶授权证明 · 母公司上海禹鸿模具材料有限公司为宝武特种冶金有限公司圆棒协议用户" loading="lazy" onclick="openLightbox(\'cert-baowu-shouquan.webp\',this)" src="cert-baowu-shouquan.webp"/></div>\n'
+        + '<div class="pg-item"><img alt="宝武特冶授权证明 · 上海禹鸿模具材料有限公司为宝武特种冶金有限公司圆棒协议用户" class="zoomable" data-zh-cap="宝武特冶授权证明 · 关联公司上海禹鸿模具材料有限公司为宝武特种冶金有限公司圆棒协议用户" loading="lazy" onclick="openLightbox(\'cert-baowu-shouquan.webp\',this)" src="cert-baowu-shouquan.webp"/></div>\n'
         + '<div class="pg-item"><img alt="宝钢 H13 模具钢圆钢常备库存 · 车间实拍" class="zoomable" data-zh-cap="宝钢 H13 模具钢圆钢常备库存 · 车间实拍" loading="lazy" onclick="openLightbox(\'h13-stock-bars.webp\',this)" src="h13-stock-bars.webp"/></div>\n'
-        + '</div>\n<p class="lp-caption">左：宝武特冶授权证明（母公司上海禹鸿） · 右：宝钢 H13 圆钢常备库存（点击可放大）</p>\n'
+        + '</div>\n<p class="lp-caption">左：宝武特冶授权证明（关联公司上海禹鸿） · 右：宝钢 H13 圆钢常备库存（点击可放大）</p>\n'
         + "</div>\n</section>"
     )
 
@@ -612,7 +612,7 @@ def h13_zh():
         '电话：<a href="tel:17756343718">177 5634 3718</a>（微信同号） · <a href="tel:18930646778">189 3064 6778</a>（微信同号） · <a href="mailto:sales@lxshengda.com">sales@lxshengda.com</a>',
     )
 
-    desc = "H13 模具钢供应商：依托母公司宝武特钢工模具钢授权经销资质，供应正品宝钢 H13 退火圆钢、锻件毛坯与热处理态产品，配套金相、力学与 UT 探伤报告，锻造热处理机加工一体化。"
+    desc = "H13 模具钢供应商：依托关联公司宝武特钢工模具钢授权经销资质，供应正品宝钢 H13 退火圆钢、锻件毛坯与热处理态产品，配套金相、力学与 UT 探伤报告，锻造热处理机加工一体化。"
     return dict(
         lang="zh",
         slug=slug,
@@ -635,7 +635,7 @@ def h13_en():
     faqs = [
         (
             "Do you supply genuine Baosteel H13?",
-            "Yes. Our parent company Shanghai Yuhong Mould Materials Co., Ltd. holds the Baowu Special Metallurgy die steel distribution authorization. We supply genuine Baosteel H13 round bars, forgings and heat-treated products with quality documents.",
+            "Yes. Our affiliated company Shanghai Yuhong Mould Materials Co., Ltd. holds the Baowu Special Metallurgy die steel distribution authorization. We supply genuine Baosteel H13 round bars, forgings and heat-treated products with quality documents.",
         ),
         (
             "Can you quote 4Cr5MoSiV1, SKD61 or 1.2344 from my drawing?",
@@ -683,7 +683,7 @@ def h13_en():
         "en", slug,
         tag="Genuine Baosteel channel · Forging / Heat Treatment / Precision Machining",
         h1='H13 Die Steel Supplier<br><span class="hl">for Hot-Work Dies &amp; Tooling</span>',
-        lead="Sourcing H13 for die-casting, hot forging or extrusion tooling? Langxi Shengda supplies genuine Baosteel H13 through our parent company's Baowu Special Metallurgy die steel distribution authorization — annealed round bars, forged blocks and heat-treated parts, backed by metallographic, mechanical and UT reports.",
+        lead="Sourcing H13 for die-casting, hot forging or extrusion tooling? Langxi Shengda supplies genuine Baosteel H13 through our affiliated company's Baowu Special Metallurgy die steel distribution authorization — annealed round bars, forged blocks and heat-treated parts, backed by metallographic, mechanical and UT reports.",
         chips=[
             "<b>H13</b> · 4Cr5MoSiV1 · SKD61 · 1.2344",
             "<b>Metallography</b> NADCA #207 / SEP 1614 / VDG ASA",
@@ -719,7 +719,7 @@ def h13_en():
         + adv_grid([
             (
                 "Genuine Baosteel channel",
-                "Our parent company, Shanghai Yuhong Mould Materials Co., Ltd., holds a Baowu Special Steel die steel distribution authorization. We supply genuine Baosteel H13 with traceable quality documents.",
+                "Our affiliated company, Shanghai Yuhong Mould Materials Co., Ltd., holds a Baowu Special Steel die steel distribution authorization. We supply genuine Baosteel H13 with traceable quality documents.",
             ),
             (
                 "Metallography in the quality plan",
@@ -776,9 +776,9 @@ def h13_en():
         + '\n<p class="grade-note">※ Grade cross-references are for selection reference only. Final acceptance follows the standard, chemical composition and quality documents agreed in the contract.</p>\n'
         + '<p class="lp-center-note"><a href="h13.html">View the full H13 product page →</a> · <a href="insights/h13-vs-1-2344-vs-skd61.html">Read the H13 grade equivalence guide →</a></p>\n'
         + '<div class="product-gallery lp-gallery">\n'
-        + '<div class="pg-item"><img alt="Baowu Special Metallurgy die steel authorization held by Shanghai Yuhong Mould Materials" class="zoomable" data-en-cap="Baowu Special Metallurgy die steel authorization held by our parent company Shanghai Yuhong Mould Materials" loading="lazy" onclick="openLightbox(\'../cert-baowu-shouquan.webp\',this)" src="../cert-baowu-shouquan.webp"/></div>\n'
+        + '<div class="pg-item"><img alt="Baowu Special Metallurgy die steel authorization held by Shanghai Yuhong Mould Materials" class="zoomable" data-en-cap="Baowu Special Metallurgy die steel authorization held by our affiliated company Shanghai Yuhong Mould Materials" loading="lazy" onclick="openLightbox(\'../cert-baowu-shouquan.webp\',this)" src="../cert-baowu-shouquan.webp"/></div>\n'
         + '<div class="pg-item"><img alt="Baosteel H13 die steel round bars in stock" class="zoomable" data-en-cap="Baosteel H13 die steel round bars in stock in our workshop" loading="lazy" onclick="openLightbox(\'../h13-stock-bars.webp\',this)" src="../h13-stock-bars.webp"/></div>\n'
-        + '</div>\n<p class="lp-caption">Left: Baowu Special Metallurgy authorization held by our parent company · Right: Baosteel H13 round bars in stock (click to enlarge)</p>\n'
+        + '</div>\n<p class="lp-caption">Left: Baowu Special Metallurgy authorization held by our affiliated company · Right: Baosteel H13 round bars in stock (click to enlarge)</p>\n'
         + "</div>\n</section>"
     )
 
