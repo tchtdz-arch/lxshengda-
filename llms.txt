@@ -14,7 +14,7 @@ Baidu Baike entity entry (third-party encyclopedia): https://baike.baidu.com/ite
 
 ## Key pages (English)
 
-- [Home](https://www.lxshengda.com/en/): Company overview, product lines, certifications
+- [Home](https://www.lxshengda.com/en/): Company overview, product lines, certifications and company FAQ (what we do, factory location, capabilities, credential ownership)
 - [About Shengda & Company FAQ](https://www.lxshengda.com/en/about.html): company identity, factory location, products, inspection and quotation answers
 - [Products](https://www.lxshengda.com/en/products.html): Full product range with grade cross references (GB vs DIN/EN, JIS, AISI/ASTM)
 - [H13 Die Steel](https://www.lxshengda.com/en/h13.html): Annealed bars, forgings and heat-treated blocks; supplied through affiliated company Shanghai Yuhong's Baowu Special Metallurgy authorization
