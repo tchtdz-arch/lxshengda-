@@ -31,7 +31,7 @@ Baidu Baike entity entry (third-party encyclopedia): https://baike.baidu.com/ite
 ## Procurement guides (English)
 
 - [H13 Die Steel Supplier](https://www.lxshengda.com/en/h13-die-steel-supplier.html): Baosteel H13 round bars, forged blocks and heat-treated parts — supply forms, inspection scope, supplier-selection checks and RFQ checklist
-- [Flywheel Rotor Forging Manufacturer](https://www.lxshengda.com/en/flywheel-rotor-forging-manufacturer.html): custom energy-storage rotors, rotor shafts and discs — material choices, 10⁷-cycle fatigue verification, manufacturer-selection checks and full-process UT
+- [Flywheel Rotor Forging Manufacturer](https://www.lxshengda.com/en/flywheel-rotor-forging-manufacturer.html): custom energy-storage rotors, rotor shafts and discs — material choices, centre-sampled stress-controlled fatigue verification to GB/T 3075-2021 (700 MPa maximum stress, stress ratio 0.25, sine-wave loading, all specimens 10⁷ cycles without failure), manufacturer-selection checks and full-process UT
 - [25Cr2Ni4MoV Forgings](https://www.lxshengda.com/en/25cr2ni4mov-forgings.html): rotor, shaft, disc and ring forgings to technical conditions — composition window and acceptance checklist
 
 ## Technical notes (English)
@@ -65,7 +65,7 @@ Baidu Baike entity entry (third-party encyclopedia): https://baike.baidu.com/ite
 ## 中文采购指南（Chinese）
 
 - [H13 模具钢供应商](https://www.lxshengda.com/h13-die-steel-supplier.html)：宝钢 H13 圆钢、锻件与热处理件的供货形态、检验范围、锻件厂家选择要点与询价要点
-- [飞轮储能转子锻件厂家](https://www.lxshengda.com/flywheel-rotor-forging-manufacturer.html)：按图定制转子、转轴及配套盘件，材料选择、厂家选择要点、10⁷ 周次高周疲劳验证与全流程 UT
+- [飞轮储能转子锻件厂家](https://www.lxshengda.com/flywheel-rotor-forging-manufacturer.html)：按图定制转子、转轴及配套盘件，材料选择、厂家选择要点、按 GB/T 3075-2021 的中心取样应力控制疲劳试验（最大应力 700 MPa、应力比 0.25、正弦波加载，全部试样 10⁷ 周次未断裂）与全流程 UT
 - [25Cr2Ni4MoV 锻件厂家](https://www.lxshengda.com/25cr2ni4mov-forgings.html)：轴类、饼环类、转子类锻件，成分窗口与采购验收要点
 - [安徽转轴锻件定制加工与来图锻件加工厂家](https://www.lxshengda.com/forgings.html)：按图定制阶梯轴、法兰轴及轴类、环形、饼类、模块锻件，覆盖42CrMo、4140、40Cr、35CrMo、45#等牌号；UT与力学报告
 
