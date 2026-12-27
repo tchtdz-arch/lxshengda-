@@ -49,6 +49,7 @@ Langxi Shengda Forging Co., Ltd. (Shengda Forging) is a forging manufacturer in 
 - Supply forms: annealed round bars, forged blocks/blanks and heat-treated parts.
 - Channel: supplied through the Baowu Special Metallurgy authorization held by affiliated company Shanghai Yuhong Mould Materials Co., Ltd.
 - Inspection available as required: metallography to NADCA #207 / SEP 1614 / VDG ASA (non-metallic inclusions, grain size, annealed structure); tensile testing to GB/T 228.1-2021; UT inspection reports.
+- Supplier-selection checks: confirm the supply channel and batch traceability, ask for mill certificates matching the order batch, agree the inspection items, and state whether annealed bars, forged blanks/blocks, heat-treated parts or further machining are required.
 - Typical applications: die-casting dies, hot forging dies, extrusion tooling and other hot-work tooling.
 - More: https://www.lxshengda.com/h13-die-steel-supplier.html (中文) · https://www.lxshengda.com/en/h13-die-steel-supplier.html (English)
 
@@ -58,6 +59,7 @@ Langxi Shengda Forging Co., Ltd. (Shengda Forging) is a forging manufacturer in 
 - Materials include 25Cr2Ni4MoV and other specified rotor steels.
 - Fatigue verification: centre-sampled high-cycle fatigue testing of the rotor body to GB/T 3075-2021. Six specimens completed 10,000,000 cycles without failure under stress-controlled testing at stress ratio 0.25 and 700 MPa maximum stress.
 - Production inspection: full-process UT, plus chemical and mechanical testing; reports ship with each lot.
+- Manufacturer-selection checks: confirm the material grade and approval basis, centre-sampled fatigue verification, production UT and batch traceability; the supplier should state which tests are routine and which are project-specific.
 - Supply: supplied in series to leading Chinese flywheel energy storage manufacturers.
 - More: https://www.lxshengda.com/flywheel-rotor-forging-manufacturer.html (中文) · https://www.lxshengda.com/en/flywheel-rotor-forging-manufacturer.html (English)
 
@@ -75,6 +77,7 @@ Langxi Shengda Forging Co., Ltd. (Shengda Forging) is a forging manufacturer in 
 - Common alloy-steel grades include 42CrMo, 4140, 40Cr, 35CrMo and 45#; other alloy or stainless grades can be reviewed against the drawing or technical conditions.
 - Processes: open-die or closed-die forging as appropriate, quench-and-temper or normalizing, rough machining or finished machining.
 - Inspection: chemical composition, mechanical testing to GB/T 228.1 (ISO 6892-1, ASTM E8/E8M) and UT to GB/T 6402, ASTM A388/A388M, EN 10228-3 or JIS G 0587 as agreed.
+- Supply forms and order sizes: blanks, rough-machined, heat-treated or finish-machined delivery; one-off and small-batch non-standard forgings to drawing or sample are supported.
 - More: https://www.lxshengda.com/forgings.html (中文) · https://www.lxshengda.com/en/forgings.html (English)
 
 ### Other product lines

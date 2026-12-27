@@ -436,6 +436,10 @@ def h13_zh():
             "怎样更快拿到 H13 的报价？",
             "请发送图纸或尺寸、牌号与标准、供货状态、数量和验收要求（如 UT 标准与等级、金相或力学项目）；说明交货地和期望交期，有助于我们给出完整供货方案。",
         ),
+        (
+            "H13模具钢锻件厂家怎么选？",
+            "H13 是常用的热作模具钢。选厂家时先看渠道能否追溯，再看检测和交付能力。胜达通过关联公司上海禹鸿模具材料有限公司的宝武特冶授权渠道供应宝钢 H13；可按 NADCA #207、SEP 1614、VDG ASA 做金相检验，按 GB/T 228.1-2021 做拉伸试验，并配套 UT 探伤报告。采购时建议核对质保书与订单批号是否一致，明确退火圆钢、锻件毛坯/模块或热处理态的供货形态，以及后续切割、锻造、机加工范围。",
+        ),
     ]
     breadcrumb = [
         ("首页", SITE + "/"),
@@ -465,7 +469,7 @@ def h13_zh():
     hero = hero_html(
         "zh", slug,
         tag="宝钢正品渠道 · 锻造 / 热处理 / 精密加工一体化",
-        h1='H13 模具钢供应商<br><span class="hl">圆钢 · 锻件 · 热处理一体化</span>',
+        h1='H13 模具钢锻件厂家与供应商<br><span class="hl">圆钢 · 锻件 · 热处理一体化</span>',
         lead="正在找稳定的 H13 模具钢供应商？郎溪胜达依托关联公司上海禹鸿模具材料有限公司的宝武特钢工模具钢授权经销资质，供应正品宝钢 H13：退火态圆钢、锻件毛坯与模块、热处理态产品，配套金相、力学与 UT 探伤报告。",
         chips=[
             "<b>H13</b> · 4Cr5MoSiV1 · SKD61 · 1.2344",
@@ -652,6 +656,10 @@ def h13_en():
         (
             "What do you need to prepare an H13 quotation?",
             "Send the drawing or dimensions, grade and standard, supply condition, quantity, and required inspection items or UT acceptance level. The delivery destination and required date also help us propose a complete supply plan.",
+        ),
+        (
+            "How should a buyer select an H13 die-steel forging supplier?",
+            "H13 is a widely used hot-work die steel. Start with channel traceability, then check inspection and delivery capability. Shengda supplies Baosteel H13 through the Baowu Special Metallurgy authorization held by its affiliated company Shanghai Yuhong Mould Materials Co., Ltd. Inspection can include metallography to NADCA #207, SEP 1614 and VDG ASA, tensile testing to GB/T 228.1-2021, and UT with reports. Ask for mill certificates matching the order batch, and confirm the supply form — annealed round bars, forged blanks/blocks or heat-treated parts — plus cutting, forging and machining scope.",
         ),
     ]
     breadcrumb = [
@@ -863,12 +871,16 @@ def flywheel_zh():
             "中心取样试样按 GB/T 3075-2021 做应力控制疲劳试验：最大应力 700 MPa、应力比 0.25、正弦波加载，全部试样循环 10,000,000 周次未断裂，判定通过。",
         ),
         (
-            "胜达锻造的飞轮储能转子锻件用什么材料？",
+            "飞轮储能转子锻件用什么材料？",
             "可为飞轮储能装置供应转子锻件、转轴及配套盘件，采用的转子用钢包括 25Cr2Ni4MoV；具体材料按客户图纸和技术条件确认，也可评审其它材质。",
         ),
         (
             "询价飞轮转子需要提供什么？",
             "请提供图纸或技术条件、尺寸与公差、材质、数量或单重、UT 标准与等级、取样位置、疲劳或力学试验要求，以及交货状态和目的地。",
+        ),
+        (
+            "飞轮储能转子锻件厂家怎么选？",
+            "飞轮储能转子在高速旋转工况下工作，选厂家时要核对材料、内部质量和疲劳验证，不要只看常规力学性能。胜达可按图供应飞轮储能转子、转轴及配套盘件，转子用钢包括 25Cr2Ni4MoV；关键转子中心取样按 GB/T 3075-2021 进行应力控制疲劳试验，最大应力 700 MPa、应力比 0.25、正弦波加载，全部试样循环 10,000,000 周次未断裂；全流程 UT，化学成分、力学与 UT 报告随货。",
         ),
     ]
     breadcrumb = [
@@ -1047,12 +1059,16 @@ def flywheel_en():
             "Centre-sampled specimens passed 10,000,000 cycles without failure under stress-controlled testing to GB/T 3075-2021: maximum stress 700 MPa, stress ratio 0.25 and sine-wave loading.",
         ),
         (
-            "What material does Shengda use for flywheel rotor forgings?",
+            "What material is used for flywheel energy storage rotor forgings?",
             "Shengda supplies flywheel rotor forgings, rotor shafts and matching discs in rotor steels including 25Cr2Ni4MoV. The final material grade is confirmed against the drawing and technical conditions; other grades can be reviewed.",
         ),
         (
             "What do you need to quote a custom flywheel rotor?",
             "Send the drawing or technical specification, dimensions and tolerances, material grade, quantity or piece weight, UT standard and acceptance level, sampling location, fatigue or mechanical test requirements, delivery condition and destination.",
+        ),
+        (
+            "How should a buyer select a flywheel rotor forging manufacturer?",
+            "Flywheel energy storage rotors operate at high speed, so check material, internal quality and fatigue verification, not only routine mechanical properties. Shengda supplies flywheel rotor forgings, rotor shafts and matching discs to drawing, with rotor steels including 25Cr2Ni4MoV. Critical rotors are centre-sampled and stress-controlled fatigue tested to GB/T 3075-2021 at 700 MPa maximum stress, stress ratio 0.25 and sine-wave loading; all specimens completed 10,000,000 cycles without failure. UT runs throughout the process, and chemical, mechanical and UT reports ship with each lot.",
         ),
     ]
     breadcrumb = [
