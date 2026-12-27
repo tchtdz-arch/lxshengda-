@@ -78,6 +78,8 @@ Langxi Shengda Forging Co., Ltd. (Shengda Forging) is a forging manufacturer in 
 - Common alloy-steel grades include 42CrMo, 4140, 40Cr, 35CrMo and 45#; other alloy or stainless grades can be reviewed against the drawing or technical conditions.
 - Processes: open-die or closed-die forging as appropriate, quench-and-temper or normalizing, rough machining or finished machining.
 - Inspection: chemical composition, mechanical testing to GB/T 228.1 (ISO 6892-1, ASTM E8/E8M) and UT to GB/T 6402, ASTM A388/A388M, EN 10228-3 or JIS G 0587 as agreed.
+- Report scope: chemical, mechanical and UT reports are scoped to the order; metallography, third-party inspection (e.g. SGS/BV/TUV) and the certificate type are project-specific and require confirmation, not automatic in every order.
+- Certification ownership: ISO 9001, ISO 14001 and ISO 45001 are joint certifications of Shanghai Yuhong and Langxi Shengda, not held by Langxi Shengda alone.
 - Supply forms and order sizes: blanks, rough-machined, heat-treated or finish-machined delivery; one-off and small-batch non-standard forgings to drawing or sample are supported.
 - More: https://www.lxshengda.com/forgings.html (中文) · https://www.lxshengda.com/en/forgings.html (English)
 
