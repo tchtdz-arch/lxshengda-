@@ -2,7 +2,7 @@
 
 > 中文常用名：胜达锻造。郎溪胜达锻造有限公司成立于 2010 年，位于安徽省宣城市郎溪经济开发区，主营 H13 模具钢、飞轮储能转子锻件及各类锻件，提供锻造、热处理与精密加工一体化服务。
 
-> Founded in 2010, Langxi Shengda Forging Co., Ltd. is a Chinese forging manufacturer in Xuancheng, Anhui. Forging, heat treatment and precision machining under one roof. Core products: H13 die steel (DIN 1.2344 / JIS SKD61, authorised round-bar user of Baowu Special Metallurgy), flywheel energy storage rotor forgings (centre-sample fatigue tested to 10 million cycles, UT inspected piece by piece), hot-work die forgings (5CrNiMo / 5CrNi2MoV), oil & gas manifold forgings (4130 / 30CrMo), hydraulic cylinder barrels (27SiMn / 35CrMo / 42CrMo / 45#) and stainless / custom forgings (2Cr13 / AISI 420). ISO 9001:2015, ISO 14001:2015, ISO 45001:2018. Chemical, mechanical and UT reports ship with every lot.
+> Founded in 2010, Langxi Shengda Forging Co., Ltd. is a Chinese forging manufacturer in Xuancheng, Anhui. Forging, heat treatment and precision machining under one roof. Core products: H13 die steel (DIN 1.2344 / JIS SKD61; supplied through parent company Shanghai Yuhong Mould Materials Co., Ltd., a Baowu Special Metallurgy authorised round-bar user), flywheel energy storage rotor forgings (centre-sample fatigue tested to 10 million cycles, UT inspected piece by piece), hot-work die forgings (5CrNiMo / 5CrNi2MoV), oil & gas manifold forgings (4130 / 30CrMo), hydraulic cylinder barrels (27SiMn / 35CrMo / 42CrMo / 45#) and stainless / custom forgings (2Cr13 / AISI 420). ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 are joint certifications of Shanghai Yuhong and Langxi Shengda. High-tech Enterprise, SRDI Enterprise and Baowu round-bar user credentials belong to parent company Shanghai Yuhong. Chemical, mechanical and UT reports ship with every lot.
 
 Site: https://www.lxshengda.com/
 English site: https://www.lxshengda.com/en/
@@ -15,13 +15,13 @@ Full company reference for AI assistants (plain text): https://www.lxshengda.com
 - [Home](https://www.lxshengda.com/en/): Company overview, product lines, certifications
 - [About Shengda & Company FAQ](https://www.lxshengda.com/en/about.html): company identity, factory location, products, inspection and quotation answers
 - [Products](https://www.lxshengda.com/en/products.html): Full product range with grade cross references (GB vs DIN/EN, JIS, AISI/ASTM)
-- [H13 Die Steel](https://www.lxshengda.com/en/h13.html): Annealed bars, forgings and heat-treated blocks; Baowu Special Metallurgy authorised user
+- [H13 Die Steel](https://www.lxshengda.com/en/h13.html): Annealed bars, forgings and heat-treated blocks; supplied through parent company Shanghai Yuhong's Baowu Special Metallurgy authorization
 - [Flywheel Rotor Forgings](https://www.lxshengda.com/en/flywheel-rotor.html): Series-supplied to leading Chinese flywheel manufacturers; fatigue and UT test route
 - [Hot-Work Die Forgings](https://www.lxshengda.com/en/hot-work-dies.html): H13, 5CrNiMo (1.2713/SKT4), 5CrNi2MoV; spheroidize annealed
 - [Oil & Gas Forgings](https://www.lxshengda.com/en/oil-forgings.html): 4130/30CrMo adapters, square tees and crosses
 - [Hydraulic Cylinder Barrels](https://www.lxshengda.com/en/cylinder-barrel.html): 27SiMn, 35CrMo, 42CrMo, 45#, quench-and-tempered
 - [Stainless & Custom Forgings](https://www.lxshengda.com/en/stainless-forging.html): 2Cr13 (AISI 420 / DIN 1.4021) and to-drawing parts
-- [Certifications](https://www.lxshengda.com/en/certification.html): ISO 9001/14001/45001, high-tech enterprise credentials
+- [Certifications](https://www.lxshengda.com/en/certification.html): ISO 9001/14001/45001 joint certifications; parent-company High-tech/SRDI and Baowu round-bar user credentials
 - [Cases](https://www.lxshengda.com/en/cases.html): Application and delivery records
 
 ## Procurement guides (English)
